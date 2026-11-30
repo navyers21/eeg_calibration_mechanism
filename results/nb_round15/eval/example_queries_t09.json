@@ -1,0 +1,5407 @@
+{
+ "target": 9,
+ "gallery": "G2",
+ "note": "zero labels, s4R4 query draw 0, calibration draw 0 (k = 100 offset)",
+ "queries": [
+  {
+   "query": 0,
+   "correct": "aircraft_carrier",
+   "rank": 34,
+   "top5": [
+    [
+     "spoon",
+     0.4594
+    ],
+    [
+     "ladle",
+     0.456
+    ],
+    [
+     "submarine",
+     0.451
+    ],
+    [
+     "dreidel",
+     0.4431
+    ],
+    [
+     "cleaver",
+     0.4124
+    ]
+   ]
+  },
+  {
+   "query": 1,
+   "correct": "antelope",
+   "rank": 76,
+   "top5": [
+    [
+     "ladle",
+     0.4876
+    ],
+    [
+     "ice_cube",
+     0.4753
+    ],
+    [
+     "dreidel",
+     0.4684
+    ],
+    [
+     "wok",
+     0.4624
+    ],
+    [
+     "espresso",
+     0.4594
+    ]
+   ]
+  },
+  {
+   "query": 2,
+   "correct": "backscratcher",
+   "rank": 3,
+   "top5": [
+    [
+     "garlic",
+     0.4547
+    ],
+    [
+     "wok",
+     0.4543
+    ],
+    [
+     "backscratcher",
+     0.4479
+    ],
+    [
+     "egg",
+     0.4466
+    ],
+    [
+     "dreidel",
+     0.4414
+    ]
+   ]
+  },
+  {
+   "query": 3,
+   "correct": "balance_beam",
+   "rank": 29,
+   "top5": [
+    [
+     "bench",
+     0.4802
+    ],
+    [
+     "spatula",
+     0.4551
+    ],
+    [
+     "bread",
+     0.4185
+    ],
+    [
+     "baseball_bat",
+     0.4094
+    ],
+    [
+     "basketball",
+     0.406
+    ]
+   ]
+  },
+  {
+   "query": 4,
+   "correct": "banana",
+   "rank": 1,
+   "top5": [
+    [
+     "banana",
+     0.5137
+    ],
+    [
+     "boat",
+     0.4645
+    ],
+    [
+     "tape_recorder",
+     0.4599
+    ],
+    [
+     "onion",
+     0.4538
+    ],
+    [
+     "jeep",
+     0.4534
+    ]
+   ]
+  },
+  {
+   "query": 5,
+   "correct": "baseball_bat",
+   "rank": 1,
+   "top5": [
+    [
+     "baseball_bat",
+     0.4883
+    ],
+    [
+     "caterpillar",
+     0.4423
+    ],
+    [
+     "tube_top",
+     0.4333
+    ],
+    [
+     "slide",
+     0.4146
+    ],
+    [
+     "fork",
+     0.4081
+    ]
+   ]
+  },
+  {
+   "query": 6,
+   "correct": "basil",
+   "rank": 1,
+   "top5": [
+    [
+     "basil",
+     0.4235
+    ],
+    [
+     "dragonfly",
+     0.3952
+    ],
+    [
+     "kettle",
+     0.3908
+    ],
+    [
+     "scallion",
+     0.3809
+    ],
+    [
+     "metal_detector",
+     0.3796
+    ]
+   ]
+  },
+  {
+   "query": 7,
+   "correct": "basketball",
+   "rank": 9,
+   "top5": [
+    [
+     "station_wagon",
+     0.5148
+    ],
+    [
+     "table",
+     0.5072
+    ],
+    [
+     "spatula",
+     0.4773
+    ],
+    [
+     "skateboard",
+     0.477
+    ],
+    [
+     "balance_beam",
+     0.4737
+    ]
+   ]
+  },
+  {
+   "query": 8,
+   "correct": "bassoon",
+   "rank": 14,
+   "top5": [
+    [
+     "pickax",
+     0.4263
+    ],
+    [
+     "brace",
+     0.3911
+    ],
+    [
+     "okra",
+     0.3857
+    ],
+    [
+     "basketball",
+     0.3839
+    ],
+    [
+     "backscratcher",
+     0.3817
+    ]
+   ]
+  },
+  {
+   "query": 9,
+   "correct": "baton4",
+   "rank": 25,
+   "top5": [
+    [
+     "dreidel",
+     0.4505
+    ],
+    [
+     "cd_player",
+     0.4495
+    ],
+    [
+     "modem",
+     0.4305
+    ],
+    [
+     "bottle_opener",
+     0.4305
+    ],
+    [
+     "windshield",
+     0.4298
+    ]
+   ]
+  },
+  {
+   "query": 10,
+   "correct": "batter",
+   "rank": 49,
+   "top5": [
+    [
+     "slingshot",
+     0.3604
+    ],
+    [
+     "hammer",
+     0.3493
+    ],
+    [
+     "bench",
+     0.3479
+    ],
+    [
+     "scallion",
+     0.3466
+    ],
+    [
+     "french_horn",
+     0.346
+    ]
+   ]
+  },
+  {
+   "query": 11,
+   "correct": "beaver",
+   "rank": 11,
+   "top5": [
+    [
+     "pepper1",
+     0.4569
+    ],
+    [
+     "bonnet",
+     0.4437
+    ],
+    [
+     "bench",
+     0.4329
+    ],
+    [
+     "tomato_sauce",
+     0.4248
+    ],
+    [
+     "marijuana",
+     0.4232
+    ]
+   ]
+  },
+  {
+   "query": 12,
+   "correct": "bench",
+   "rank": 24,
+   "top5": [
+    [
+     "pajamas",
+     0.4932
+    ],
+    [
+     "glove",
+     0.4543
+    ],
+    [
+     "sandpaper",
+     0.4538
+    ],
+    [
+     "unicycle",
+     0.4494
+    ],
+    [
+     "baseball_bat",
+     0.4482
+    ]
+   ]
+  },
+  {
+   "query": 13,
+   "correct": "bike",
+   "rank": 27,
+   "top5": [
+    [
+     "ice_pack",
+     0.4645
+    ],
+    [
+     "okra",
+     0.4623
+    ],
+    [
+     "strawberry",
+     0.4621
+    ],
+    [
+     "dragonfly",
+     0.4575
+    ],
+    [
+     "volleyball",
+     0.4551
+    ]
+   ]
+  },
+  {
+   "query": 14,
+   "correct": "birthday_cake",
+   "rank": 33,
+   "top5": [
+    [
+     "creme_brulee",
+     0.4106
+    ],
+    [
+     "sandpaper",
+     0.3987
+    ],
+    [
+     "batter",
+     0.3834
+    ],
+    [
+     "hammer",
+     0.3787
+    ],
+    [
+     "balance_beam",
+     0.3721
+    ]
+   ]
+  },
+  {
+   "query": 15,
+   "correct": "blowtorch",
+   "rank": 3,
+   "top5": [
+    [
+     "sailboat",
+     0.5062
+    ],
+    [
+     "cleaver",
+     0.5045
+    ],
+    [
+     "blowtorch",
+     0.4797
+    ],
+    [
+     "ladle",
+     0.4682
+    ],
+    [
+     "flamingo",
+     0.463
+    ]
+   ]
+  },
+  {
+   "query": 16,
+   "correct": "boat",
+   "rank": 6,
+   "top5": [
+    [
+     "unicycle",
+     0.4814
+    ],
+    [
+     "tick",
+     0.4799
+    ],
+    [
+     "cupcake",
+     0.4701
+    ],
+    [
+     "caterpillar",
+     0.4641
+    ],
+    [
+     "onion",
+     0.4612
+    ]
+   ]
+  },
+  {
+   "query": 17,
+   "correct": "bok_choy",
+   "rank": 10,
+   "top5": [
+    [
+     "marijuana",
+     0.47
+    ],
+    [
+     "cashew",
+     0.4434
+    ],
+    [
+     "lettuce",
+     0.4294
+    ],
+    [
+     "raspberry",
+     0.4257
+    ],
+    [
+     "popcorn",
+     0.4139
+    ]
+   ]
+  },
+  {
+   "query": 18,
+   "correct": "bonnet",
+   "rank": 19,
+   "top5": [
+    [
+     "cookie",
+     0.4722
+    ],
+    [
+     "buggy",
+     0.4579
+    ],
+    [
+     "jukebox",
+     0.4488
+    ],
+    [
+     "sleeping_bag",
+     0.4386
+    ],
+    [
+     "walnut",
+     0.4351
+    ]
+   ]
+  },
+  {
+   "query": 19,
+   "correct": "bottle_opener",
+   "rank": 5,
+   "top5": [
+    [
+     "dreidel",
+     0.5274
+    ],
+    [
+     "bullet",
+     0.4907
+    ],
+    [
+     "cd_player",
+     0.4885
+    ],
+    [
+     "wok",
+     0.4709
+    ],
+    [
+     "bottle_opener",
+     0.4553
+    ]
+   ]
+  },
+  {
+   "query": 20,
+   "correct": "brace",
+   "rank": 1,
+   "top5": [
+    [
+     "brace",
+     0.49
+    ],
+    [
+     "dreidel",
+     0.4889
+    ],
+    [
+     "cleaver",
+     0.479
+    ],
+    [
+     "creme_brulee",
+     0.4671
+    ],
+    [
+     "garlic",
+     0.458
+    ]
+   ]
+  },
+  {
+   "query": 21,
+   "correct": "bread",
+   "rank": 144,
+   "top5": [
+    [
+     "espresso",
+     0.4636
+    ],
+    [
+     "egg",
+     0.4572
+    ],
+    [
+     "garlic",
+     0.4404
+    ],
+    [
+     "dreidel",
+     0.4314
+    ],
+    [
+     "purse",
+     0.4271
+    ]
+   ]
+  },
+  {
+   "query": 22,
+   "correct": "breadbox",
+   "rank": 37,
+   "top5": [
+    [
+     "eagle",
+     0.4774
+    ],
+    [
+     "cleaver",
+     0.4621
+    ],
+    [
+     "tongs",
+     0.4609
+    ],
+    [
+     "scooter",
+     0.4534
+    ],
+    [
+     "fork",
+     0.4456
+    ]
+   ]
+  },
+  {
+   "query": 23,
+   "correct": "bug",
+   "rank": 16,
+   "top5": [
+    [
+     "crumb",
+     0.4196
+    ],
+    [
+     "scallop",
+     0.4022
+    ],
+    [
+     "bonnet",
+     0.3952
+    ],
+    [
+     "unicycle",
+     0.3885
+    ],
+    [
+     "lettuce",
+     0.3859
+    ]
+   ]
+  },
+  {
+   "query": 24,
+   "correct": "buggy",
+   "rank": 1,
+   "top5": [
+    [
+     "buggy",
+     0.4662
+    ],
+    [
+     "tomato_sauce",
+     0.4385
+    ],
+    [
+     "crib",
+     0.4375
+    ],
+    [
+     "cart",
+     0.4329
+    ],
+    [
+     "sleeping_bag",
+     0.4267
+    ]
+   ]
+  },
+  {
+   "query": 25,
+   "correct": "bullet",
+   "rank": 32,
+   "top5": [
+    [
+     "submarine",
+     0.4864
+    ],
+    [
+     "handbrake",
+     0.4857
+    ],
+    [
+     "television",
+     0.48
+    ],
+    [
+     "spoon",
+     0.472
+    ],
+    [
+     "seagull",
+     0.4712
+    ]
+   ]
+  },
+  {
+   "query": 26,
+   "correct": "bun",
+   "rank": 15,
+   "top5": [
+    [
+     "wallpaper",
+     0.5244
+    ],
+    [
+     "rug",
+     0.5202
+    ],
+    [
+     "cart",
+     0.5045
+    ],
+    [
+     "raspberry",
+     0.483
+    ],
+    [
+     "pajamas",
+     0.4612
+    ]
+   ]
+  },
+  {
+   "query": 27,
+   "correct": "bush",
+   "rank": 53,
+   "top5": [
+    [
+     "espresso",
+     0.4507
+    ],
+    [
+     "dreidel",
+     0.4365
+    ],
+    [
+     "duffel_bag",
+     0.433
+    ],
+    [
+     "egg",
+     0.4308
+    ],
+    [
+     "boat",
+     0.4258
+    ]
+   ]
+  },
+  {
+   "query": 28,
+   "correct": "calamari",
+   "rank": 84,
+   "top5": [
+    [
+     "okra",
+     0.4424
+    ],
+    [
+     "creme_brulee",
+     0.4279
+    ],
+    [
+     "pickax",
+     0.4143
+    ],
+    [
+     "bonnet",
+     0.4138
+    ],
+    [
+     "lettuce",
+     0.3965
+    ]
+   ]
+  },
+  {
+   "query": 29,
+   "correct": "candlestick",
+   "rank": 1,
+   "top5": [
+    [
+     "candlestick",
+     0.3985
+    ],
+    [
+     "volleyball",
+     0.3578
+    ],
+    [
+     "laundry_basket",
+     0.3529
+    ],
+    [
+     "taillight",
+     0.3494
+    ],
+    [
+     "jelly_bean",
+     0.3247
+    ]
+   ]
+  },
+  {
+   "query": 30,
+   "correct": "cart",
+   "rank": 2,
+   "top5": [
+    [
+     "crib",
+     0.4815
+    ],
+    [
+     "cart",
+     0.4743
+    ],
+    [
+     "glove",
+     0.4722
+    ],
+    [
+     "buggy",
+     0.4666
+    ],
+    [
+     "raspberry",
+     0.4636
+    ]
+   ]
+  },
+  {
+   "query": 31,
+   "correct": "cashew",
+   "rank": 2,
+   "top5": [
+    [
+     "raspberry",
+     0.5303
+    ],
+    [
+     "cashew",
+     0.5016
+    ],
+    [
+     "dessert",
+     0.4476
+    ],
+    [
+     "lettuce",
+     0.443
+    ],
+    [
+     "chest2",
+     0.4153
+    ]
+   ]
+  },
+  {
+   "query": 32,
+   "correct": "cat",
+   "rank": 100,
+   "top5": [
+    [
+     "tongs",
+     0.4221
+    ],
+    [
+     "skateboard",
+     0.4154
+    ],
+    [
+     "rhinoceros",
+     0.3994
+    ],
+    [
+     "treadmill",
+     0.3811
+    ],
+    [
+     "ice_cube",
+     0.3786
+    ]
+   ]
+  },
+  {
+   "query": 33,
+   "correct": "caterpillar",
+   "rank": 51,
+   "top5": [
+    [
+     "gorilla",
+     0.4471
+    ],
+    [
+     "bottle_opener",
+     0.4394
+    ],
+    [
+     "manatee",
+     0.4322
+    ],
+    [
+     "dreidel",
+     0.4238
+    ],
+    [
+     "eel",
+     0.4152
+    ]
+   ]
+  },
+  {
+   "query": 34,
+   "correct": "cd_player",
+   "rank": 1,
+   "top5": [
+    [
+     "cd_player",
+     0.4822
+    ],
+    [
+     "coconut",
+     0.456
+    ],
+    [
+     "ice_cube",
+     0.4463
+    ],
+    [
+     "garlic",
+     0.4269
+    ],
+    [
+     "sailboat",
+     0.4255
+    ]
+   ]
+  },
+  {
+   "query": 35,
+   "correct": "chain",
+   "rank": 5,
+   "top5": [
+    [
+     "tape_recorder",
+     0.4936
+    ],
+    [
+     "baseball_bat",
+     0.4868
+    ],
+    [
+     "onion",
+     0.4767
+    ],
+    [
+     "music_box",
+     0.4735
+    ],
+    [
+     "chain",
+     0.4691
+    ]
+   ]
+  },
+  {
+   "query": 36,
+   "correct": "chaps",
+   "rank": 14,
+   "top5": [
+    [
+     "coverall",
+     0.4443
+    ],
+    [
+     "cat",
+     0.4442
+    ],
+    [
+     "piglet",
+     0.4437
+    ],
+    [
+     "kneepad",
+     0.4362
+    ],
+    [
+     "muff",
+     0.4122
+    ]
+   ]
+  },
+  {
+   "query": 37,
+   "correct": "cheese",
+   "rank": 51,
+   "top5": [
+    [
+     "crab",
+     0.4151
+    ],
+    [
+     "sailboat",
+     0.403
+    ],
+    [
+     "crumb",
+     0.3888
+    ],
+    [
+     "mosquito",
+     0.381
+    ],
+    [
+     "freezer",
+     0.3751
+    ]
+   ]
+  },
+  {
+   "query": 38,
+   "correct": "cheetah",
+   "rank": 9,
+   "top5": [
+    [
+     "raspberry",
+     0.4444
+    ],
+    [
+     "pheasant",
+     0.4402
+    ],
+    [
+     "lettuce",
+     0.4346
+    ],
+    [
+     "beaver",
+     0.4327
+    ],
+    [
+     "unicycle",
+     0.4324
+    ]
+   ]
+  },
+  {
+   "query": 39,
+   "correct": "chest2",
+   "rank": 2,
+   "top5": [
+    [
+     "station_wagon",
+     0.4916
+    ],
+    [
+     "chest2",
+     0.4852
+    ],
+    [
+     "duffel_bag",
+     0.4814
+    ],
+    [
+     "tape_recorder",
+     0.481
+    ],
+    [
+     "boat",
+     0.4792
+    ]
+   ]
+  },
+  {
+   "query": 40,
+   "correct": "chime",
+   "rank": 96,
+   "top5": [
+    [
+     "fork",
+     0.4773
+    ],
+    [
+     "pickax",
+     0.4543
+    ],
+    [
+     "punch2",
+     0.4521
+    ],
+    [
+     "candlestick",
+     0.4465
+    ],
+    [
+     "cleaver",
+     0.4458
+    ]
+   ]
+  },
+  {
+   "query": 41,
+   "correct": "chopsticks",
+   "rank": 28,
+   "top5": [
+    [
+     "seagull",
+     0.4539
+    ],
+    [
+     "garlic",
+     0.4505
+    ],
+    [
+     "submarine",
+     0.4366
+    ],
+    [
+     "dreidel",
+     0.4336
+    ],
+    [
+     "eel",
+     0.4277
+    ]
+   ]
+  },
+  {
+   "query": 42,
+   "correct": "cleat",
+   "rank": 113,
+   "top5": [
+    [
+     "orchid",
+     0.3606
+    ],
+    [
+     "garlic",
+     0.3514
+    ],
+    [
+     "brace",
+     0.3504
+    ],
+    [
+     "dreidel",
+     0.3459
+    ],
+    [
+     "eel",
+     0.3362
+    ]
+   ]
+  },
+  {
+   "query": 43,
+   "correct": "cleaver",
+   "rank": 2,
+   "top5": [
+    [
+     "taillight",
+     0.4442
+    ],
+    [
+     "cleaver",
+     0.4397
+    ],
+    [
+     "fork",
+     0.417
+    ],
+    [
+     "basketball",
+     0.4169
+    ],
+    [
+     "spoon",
+     0.4032
+    ]
+   ]
+  },
+  {
+   "query": 44,
+   "correct": "coat",
+   "rank": 7,
+   "top5": [
+    [
+     "cd_player",
+     0.5043
+    ],
+    [
+     "t-shirt",
+     0.4537
+    ],
+    [
+     "rhinoceros",
+     0.4522
+    ],
+    [
+     "sailboat",
+     0.4486
+    ],
+    [
+     "egg",
+     0.4454
+    ]
+   ]
+  },
+  {
+   "query": 45,
+   "correct": "cobra",
+   "rank": 80,
+   "top5": [
+    [
+     "unicycle",
+     0.4804
+    ],
+    [
+     "rug",
+     0.4686
+    ],
+    [
+     "bench",
+     0.4648
+    ],
+    [
+     "raspberry",
+     0.4624
+    ],
+    [
+     "baseball_bat",
+     0.4577
+    ]
+   ]
+  },
+  {
+   "query": 46,
+   "correct": "coconut",
+   "rank": 2,
+   "top5": [
+    [
+     "eel",
+     0.4662
+    ],
+    [
+     "coconut",
+     0.4431
+    ],
+    [
+     "windshield",
+     0.4156
+    ],
+    [
+     "egg",
+     0.4119
+    ],
+    [
+     "espresso",
+     0.41
+    ]
+   ]
+  },
+  {
+   "query": 47,
+   "correct": "coffee_bean",
+   "rank": 58,
+   "top5": [
+    [
+     "cleat",
+     0.416
+    ],
+    [
+     "chest2",
+     0.4063
+    ],
+    [
+     "basil",
+     0.3893
+    ],
+    [
+     "aircraft_carrier",
+     0.3884
+    ],
+    [
+     "bush",
+     0.3812
+    ]
+   ]
+  },
+  {
+   "query": 48,
+   "correct": "coffeemaker",
+   "rank": 2,
+   "top5": [
+    [
+     "purse",
+     0.4418
+    ],
+    [
+     "coffeemaker",
+     0.4304
+    ],
+    [
+     "cupcake",
+     0.4187
+    ],
+    [
+     "tongs",
+     0.3793
+    ],
+    [
+     "seaweed",
+     0.3781
+    ]
+   ]
+  },
+  {
+   "query": 49,
+   "correct": "cookie",
+   "rank": 22,
+   "top5": [
+    [
+     "cupcake",
+     0.5581
+    ],
+    [
+     "basil",
+     0.5235
+    ],
+    [
+     "wine",
+     0.5135
+    ],
+    [
+     "sleeping_bag",
+     0.5075
+    ],
+    [
+     "music_box",
+     0.5062
+    ]
+   ]
+  },
+  {
+   "query": 50,
+   "correct": "cordon_bleu",
+   "rank": 15,
+   "top5": [
+    [
+     "mosquito",
+     0.4937
+    ],
+    [
+     "taillight",
+     0.4846
+    ],
+    [
+     "crumb",
+     0.4467
+    ],
+    [
+     "crab",
+     0.4409
+    ],
+    [
+     "ferry",
+     0.43
+    ]
+   ]
+  },
+  {
+   "query": 51,
+   "correct": "coverall",
+   "rank": 55,
+   "top5": [
+    [
+     "bonnet",
+     0.4962
+    ],
+    [
+     "pheasant",
+     0.4785
+    ],
+    [
+     "dalmatian",
+     0.4744
+    ],
+    [
+     "cat",
+     0.4671
+    ],
+    [
+     "cheetah",
+     0.4639
+    ]
+   ]
+  },
+  {
+   "query": 52,
+   "correct": "crab",
+   "rank": 4,
+   "top5": [
+    [
+     "crumb",
+     0.4808
+    ],
+    [
+     "cruise_ship",
+     0.4733
+    ],
+    [
+     "goose",
+     0.4723
+    ],
+    [
+     "crab",
+     0.4702
+    ],
+    [
+     "tick",
+     0.454
+    ]
+   ]
+  },
+  {
+   "query": 53,
+   "correct": "creme_brulee",
+   "rank": 1,
+   "top5": [
+    [
+     "creme_brulee",
+     0.4981
+    ],
+    [
+     "okra",
+     0.4935
+    ],
+    [
+     "spoon",
+     0.4689
+    ],
+    [
+     "onion",
+     0.4686
+    ],
+    [
+     "paperweight",
+     0.4666
+    ]
+   ]
+  },
+  {
+   "query": 54,
+   "correct": "crepe",
+   "rank": 190,
+   "top5": [
+    [
+     "crab",
+     0.4231
+    ],
+    [
+     "onion",
+     0.4064
+    ],
+    [
+     "creme_brulee",
+     0.4063
+    ],
+    [
+     "volleyball",
+     0.4062
+    ],
+    [
+     "duffel_bag",
+     0.4056
+    ]
+   ]
+  },
+  {
+   "query": 55,
+   "correct": "crib",
+   "rank": 14,
+   "top5": [
+    [
+     "marijuana",
+     0.5231
+    ],
+    [
+     "cashew",
+     0.4903
+    ],
+    [
+     "glove",
+     0.4891
+    ],
+    [
+     "rug",
+     0.4749
+    ],
+    [
+     "raspberry",
+     0.4745
+    ]
+   ]
+  },
+  {
+   "query": 56,
+   "correct": "croissant",
+   "rank": 161,
+   "top5": [
+    [
+     "chopsticks",
+     0.4042
+    ],
+    [
+     "dragonfly",
+     0.4017
+    ],
+    [
+     "table",
+     0.396
+    ],
+    [
+     "ladle",
+     0.3854
+    ],
+    [
+     "cleaver",
+     0.3843
+    ]
+   ]
+  },
+  {
+   "query": 57,
+   "correct": "crow",
+   "rank": 53,
+   "top5": [
+    [
+     "station_wagon",
+     0.5016
+    ],
+    [
+     "bush",
+     0.4842
+    ],
+    [
+     "espresso",
+     0.4784
+    ],
+    [
+     "pocket",
+     0.4608
+    ],
+    [
+     "creme_brulee",
+     0.4445
+    ]
+   ]
+  },
+  {
+   "query": 58,
+   "correct": "cruise_ship",
+   "rank": 17,
+   "top5": [
+    [
+     "bullet",
+     0.4463
+    ],
+    [
+     "bottle_opener",
+     0.4444
+    ],
+    [
+     "windshield",
+     0.424
+    ],
+    [
+     "spoon",
+     0.4121
+    ],
+    [
+     "submarine",
+     0.4061
+    ]
+   ]
+  },
+  {
+   "query": 59,
+   "correct": "crumb",
+   "rank": 2,
+   "top5": [
+    [
+     "freezer",
+     0.4472
+    ],
+    [
+     "crumb",
+     0.4138
+    ],
+    [
+     "folder",
+     0.3923
+    ],
+    [
+     "sailboat",
+     0.388
+    ],
+    [
+     "ladle",
+     0.3836
+    ]
+   ]
+  },
+  {
+   "query": 60,
+   "correct": "cupcake",
+   "rank": 5,
+   "top5": [
+    [
+     "cleat",
+     0.4225
+    ],
+    [
+     "okra",
+     0.4086
+    ],
+    [
+     "chest2",
+     0.4064
+    ],
+    [
+     "pocket",
+     0.4044
+    ],
+    [
+     "cupcake",
+     0.4035
+    ]
+   ]
+  },
+  {
+   "query": 61,
+   "correct": "dagger",
+   "rank": 39,
+   "top5": [
+    [
+     "espresso",
+     0.4085
+    ],
+    [
+     "punch2",
+     0.3894
+    ],
+    [
+     "egg",
+     0.3668
+    ],
+    [
+     "purse",
+     0.3654
+    ],
+    [
+     "t-shirt",
+     0.3623
+    ]
+   ]
+  },
+  {
+   "query": 62,
+   "correct": "dalmatian",
+   "rank": 30,
+   "top5": [
+    [
+     "baseball_bat",
+     0.5469
+    ],
+    [
+     "slide",
+     0.5402
+    ],
+    [
+     "ice_pack",
+     0.4998
+    ],
+    [
+     "bench",
+     0.4779
+    ],
+    [
+     "bassoon",
+     0.4707
+    ]
+   ]
+  },
+  {
+   "query": 63,
+   "correct": "dessert",
+   "rank": 4,
+   "top5": [
+    [
+     "bok_choy",
+     0.47
+    ],
+    [
+     "radish",
+     0.4424
+    ],
+    [
+     "lettuce",
+     0.4405
+    ],
+    [
+     "dessert",
+     0.4344
+    ],
+    [
+     "marijuana",
+     0.4241
+    ]
+   ]
+  },
+  {
+   "query": 64,
+   "correct": "dragonfly",
+   "rank": 2,
+   "top5": [
+    [
+     "bench",
+     0.3861
+    ],
+    [
+     "dragonfly",
+     0.3825
+    ],
+    [
+     "dalmatian",
+     0.3758
+    ],
+    [
+     "jeep",
+     0.3746
+    ],
+    [
+     "coverall",
+     0.3683
+    ]
+   ]
+  },
+  {
+   "query": 65,
+   "correct": "dreidel",
+   "rank": 6,
+   "top5": [
+    [
+     "espresso",
+     0.4827
+    ],
+    [
+     "bottle_opener",
+     0.478
+    ],
+    [
+     "suit",
+     0.4737
+    ],
+    [
+     "windshield",
+     0.4541
+    ],
+    [
+     "wok",
+     0.4528
+    ]
+   ]
+  },
+  {
+   "query": 66,
+   "correct": "drum",
+   "rank": 12,
+   "top5": [
+    [
+     "ice_cube",
+     0.533
+    ],
+    [
+     "windshield",
+     0.5103
+    ],
+    [
+     "handbrake",
+     0.5019
+    ],
+    [
+     "dreidel",
+     0.4975
+    ],
+    [
+     "skateboard",
+     0.4907
+    ]
+   ]
+  },
+  {
+   "query": 67,
+   "correct": "duffel_bag",
+   "rank": 8,
+   "top5": [
+    [
+     "boat",
+     0.544
+    ],
+    [
+     "chest2",
+     0.518
+    ],
+    [
+     "skateboard",
+     0.5012
+    ],
+    [
+     "creme_brulee",
+     0.4927
+    ],
+    [
+     "bullet",
+     0.4837
+    ]
+   ]
+  },
+  {
+   "query": 68,
+   "correct": "eagle",
+   "rank": 90,
+   "top5": [
+    [
+     "scallion",
+     0.4789
+    ],
+    [
+     "dragonfly",
+     0.4499
+    ],
+    [
+     "sailboat",
+     0.4271
+    ],
+    [
+     "ferry",
+     0.4269
+    ],
+    [
+     "aircraft_carrier",
+     0.4197
+    ]
+   ]
+  },
+  {
+   "query": 69,
+   "correct": "eel",
+   "rank": 9,
+   "top5": [
+    [
+     "dreidel",
+     0.4729
+    ],
+    [
+     "pickax",
+     0.4458
+    ],
+    [
+     "pocket",
+     0.4416
+    ],
+    [
+     "boat",
+     0.4324
+    ],
+    [
+     "bush",
+     0.4277
+    ]
+   ]
+  },
+  {
+   "query": 70,
+   "correct": "egg",
+   "rank": 21,
+   "top5": [
+    [
+     "bullet",
+     0.5241
+    ],
+    [
+     "dreidel",
+     0.5001
+    ],
+    [
+     "bottle_opener",
+     0.4988
+    ],
+    [
+     "cleaver",
+     0.4721
+    ],
+    [
+     "espresso",
+     0.4687
+    ]
+   ]
+  },
+  {
+   "query": 71,
+   "correct": "elephant",
+   "rank": 86,
+   "top5": [
+    [
+     "sandpaper",
+     0.4168
+    ],
+    [
+     "balance_beam",
+     0.4163
+    ],
+    [
+     "boat",
+     0.4157
+    ],
+    [
+     "pocket",
+     0.4087
+    ],
+    [
+     "wheat",
+     0.4046
+    ]
+   ]
+  },
+  {
+   "query": 72,
+   "correct": "espresso",
+   "rank": 13,
+   "top5": [
+    [
+     "ladle",
+     0.4718
+    ],
+    [
+     "punch2",
+     0.4612
+    ],
+    [
+     "cleaver",
+     0.4464
+    ],
+    [
+     "spoon",
+     0.4446
+    ],
+    [
+     "pickax",
+     0.4398
+    ]
+   ]
+  },
+  {
+   "query": 73,
+   "correct": "face_mask",
+   "rank": 8,
+   "top5": [
+    [
+     "dalmatian",
+     0.491
+    ],
+    [
+     "unicycle",
+     0.46
+    ],
+    [
+     "basketball",
+     0.4545
+    ],
+    [
+     "caterpillar",
+     0.4541
+    ],
+    [
+     "bike",
+     0.4536
+    ]
+   ]
+  },
+  {
+   "query": 74,
+   "correct": "ferry",
+   "rank": 5,
+   "top5": [
+    [
+     "submarine",
+     0.4451
+    ],
+    [
+     "sailboat",
+     0.444
+    ],
+    [
+     "freezer",
+     0.4405
+    ],
+    [
+     "crumb",
+     0.3968
+    ],
+    [
+     "ferry",
+     0.3758
+    ]
+   ]
+  },
+  {
+   "query": 75,
+   "correct": "flamingo",
+   "rank": 30,
+   "top5": [
+    [
+     "brace",
+     0.4793
+    ],
+    [
+     "pickax",
+     0.461
+    ],
+    [
+     "dagger",
+     0.4534
+    ],
+    [
+     "chopsticks",
+     0.45
+    ],
+    [
+     "cleaver",
+     0.4448
+    ]
+   ]
+  },
+  {
+   "query": 76,
+   "correct": "folder",
+   "rank": 6,
+   "top5": [
+    [
+     "cd_player",
+     0.5488
+    ],
+    [
+     "television",
+     0.5247
+    ],
+    [
+     "wok",
+     0.5109
+    ],
+    [
+     "modem",
+     0.4911
+    ],
+    [
+     "nightstand",
+     0.484
+    ]
+   ]
+  },
+  {
+   "query": 77,
+   "correct": "fork",
+   "rank": 3,
+   "top5": [
+    [
+     "eagle",
+     0.5265
+    ],
+    [
+     "punch2",
+     0.4422
+    ],
+    [
+     "fork",
+     0.4372
+    ],
+    [
+     "folder",
+     0.4256
+    ],
+    [
+     "taillight",
+     0.4246
+    ]
+   ]
+  },
+  {
+   "query": 78,
+   "correct": "freezer",
+   "rank": 2,
+   "top5": [
+    [
+     "sailboat",
+     0.455
+    ],
+    [
+     "freezer",
+     0.4252
+    ],
+    [
+     "ice_cube",
+     0.3993
+    ],
+    [
+     "stethoscope",
+     0.3831
+    ],
+    [
+     "crab",
+     0.379
+    ]
+   ]
+  },
+  {
+   "query": 79,
+   "correct": "french_horn",
+   "rank": 3,
+   "top5": [
+    [
+     "marijuana",
+     0.475
+    ],
+    [
+     "popcorn",
+     0.4622
+    ],
+    [
+     "french_horn",
+     0.4618
+    ],
+    [
+     "beaver",
+     0.4565
+    ],
+    [
+     "meatloaf",
+     0.4479
+    ]
+   ]
+  },
+  {
+   "query": 80,
+   "correct": "fruit",
+   "rank": 49,
+   "top5": [
+    [
+     "meatloaf",
+     0.487
+    ],
+    [
+     "marijuana",
+     0.4732
+    ],
+    [
+     "buggy",
+     0.4669
+    ],
+    [
+     "cart",
+     0.457
+    ],
+    [
+     "rug",
+     0.4529
+    ]
+   ]
+  },
+  {
+   "query": 81,
+   "correct": "garlic",
+   "rank": 4,
+   "top5": [
+    [
+     "flamingo",
+     0.472
+    ],
+    [
+     "sailboat",
+     0.4617
+    ],
+    [
+     "paperweight",
+     0.4587
+    ],
+    [
+     "garlic",
+     0.4533
+    ],
+    [
+     "creme_brulee",
+     0.449
+    ]
+   ]
+  },
+  {
+   "query": 82,
+   "correct": "glove",
+   "rank": 26,
+   "top5": [
+    [
+     "ice_pack",
+     0.5563
+    ],
+    [
+     "cleat",
+     0.5173
+    ],
+    [
+     "pajamas",
+     0.502
+    ],
+    [
+     "basil",
+     0.4982
+    ],
+    [
+     "music_box",
+     0.4915
+    ]
+   ]
+  },
+  {
+   "query": 83,
+   "correct": "golf_cart",
+   "rank": 9,
+   "top5": [
+    [
+     "panther",
+     0.4591
+    ],
+    [
+     "strawberry",
+     0.4529
+    ],
+    [
+     "marijuana",
+     0.4402
+    ],
+    [
+     "lettuce",
+     0.4401
+    ],
+    [
+     "cart",
+     0.4315
+    ]
+   ]
+  },
+  {
+   "query": 84,
+   "correct": "gondola",
+   "rank": 25,
+   "top5": [
+    [
+     "bench",
+     0.4657
+    ],
+    [
+     "cobra",
+     0.4153
+    ],
+    [
+     "bok_choy",
+     0.4012
+    ],
+    [
+     "slide",
+     0.3911
+    ],
+    [
+     "highchair",
+     0.3904
+    ]
+   ]
+  },
+  {
+   "query": 85,
+   "correct": "goose",
+   "rank": 7,
+   "top5": [
+    [
+     "cruise_ship",
+     0.4981
+    ],
+    [
+     "crumb",
+     0.4878
+    ],
+    [
+     "sailboat",
+     0.4806
+    ],
+    [
+     "paperweight",
+     0.4707
+    ],
+    [
+     "spoon",
+     0.4638
+    ]
+   ]
+  },
+  {
+   "query": 86,
+   "correct": "gopher",
+   "rank": 43,
+   "top5": [
+    [
+     "rhinoceros",
+     0.421
+    ],
+    [
+     "ostrich",
+     0.4122
+    ],
+    [
+     "tick",
+     0.4112
+    ],
+    [
+     "seagull",
+     0.4042
+    ],
+    [
+     "goose",
+     0.3802
+    ]
+   ]
+  },
+  {
+   "query": 87,
+   "correct": "gorilla",
+   "rank": 11,
+   "top5": [
+    [
+     "skateboard",
+     0.4785
+    ],
+    [
+     "pocket",
+     0.4663
+    ],
+    [
+     "jeep",
+     0.4627
+    ],
+    [
+     "minivan",
+     0.4397
+    ],
+    [
+     "station_wagon",
+     0.4355
+    ]
+   ]
+  },
+  {
+   "query": 88,
+   "correct": "grasshopper",
+   "rank": 7,
+   "top5": [
+    [
+     "ferry",
+     0.3936
+    ],
+    [
+     "aircraft_carrier",
+     0.3567
+    ],
+    [
+     "bonnet",
+     0.3498
+    ],
+    [
+     "orchid",
+     0.3432
+    ],
+    [
+     "dessert",
+     0.3429
+    ]
+   ]
+  },
+  {
+   "query": 89,
+   "correct": "grenade",
+   "rank": 55,
+   "top5": [
+    [
+     "slingshot",
+     0.458
+    ],
+    [
+     "chaps",
+     0.4505
+    ],
+    [
+     "purse",
+     0.4494
+    ],
+    [
+     "eel",
+     0.4436
+    ],
+    [
+     "batter",
+     0.4431
+    ]
+   ]
+  },
+  {
+   "query": 90,
+   "correct": "hamburger",
+   "rank": 14,
+   "top5": [
+    [
+     "lettuce",
+     0.4958
+    ],
+    [
+     "raspberry",
+     0.4612
+    ],
+    [
+     "marijuana",
+     0.4428
+    ],
+    [
+     "bok_choy",
+     0.4361
+    ],
+    [
+     "bug",
+     0.4351
+    ]
+   ]
+  },
+  {
+   "query": 91,
+   "correct": "hammer",
+   "rank": 54,
+   "top5": [
+    [
+     "pajamas",
+     0.45
+    ],
+    [
+     "wheat",
+     0.4429
+    ],
+    [
+     "ice_pack",
+     0.4349
+    ],
+    [
+     "glove",
+     0.4331
+    ],
+    [
+     "cart",
+     0.4096
+    ]
+   ]
+  },
+  {
+   "query": 92,
+   "correct": "handbrake",
+   "rank": 9,
+   "top5": [
+    [
+     "crumb",
+     0.401
+    ],
+    [
+     "candlestick",
+     0.3637
+    ],
+    [
+     "aircraft_carrier",
+     0.3551
+    ],
+    [
+     "ice_cube",
+     0.3511
+    ],
+    [
+     "crab",
+     0.3445
+    ]
+   ]
+  },
+  {
+   "query": 93,
+   "correct": "headscarf",
+   "rank": 1,
+   "top5": [
+    [
+     "headscarf",
+     0.4747
+    ],
+    [
+     "flamingo",
+     0.4698
+    ],
+    [
+     "mosquito",
+     0.4638
+    ],
+    [
+     "t-shirt",
+     0.463
+    ],
+    [
+     "goose",
+     0.4345
+    ]
+   ]
+  },
+  {
+   "query": 94,
+   "correct": "highchair",
+   "rank": 9,
+   "top5": [
+    [
+     "t-shirt",
+     0.514
+    ],
+    [
+     "paperweight",
+     0.4418
+    ],
+    [
+     "flamingo",
+     0.4311
+    ],
+    [
+     "onion",
+     0.4186
+    ],
+    [
+     "sailboat",
+     0.413
+    ]
+   ]
+  },
+  {
+   "query": 95,
+   "correct": "hoodie",
+   "rank": 4,
+   "top5": [
+    [
+     "garlic",
+     0.427
+    ],
+    [
+     "cd_player",
+     0.4174
+    ],
+    [
+     "dreidel",
+     0.4157
+    ],
+    [
+     "hoodie",
+     0.4128
+    ],
+    [
+     "egg",
+     0.3976
+    ]
+   ]
+  },
+  {
+   "query": 96,
+   "correct": "hummingbird",
+   "rank": 1,
+   "top5": [
+    [
+     "hummingbird",
+     0.4568
+    ],
+    [
+     "wheelchair",
+     0.4538
+    ],
+    [
+     "goose",
+     0.4526
+    ],
+    [
+     "rooster",
+     0.4462
+    ],
+    [
+     "onion",
+     0.444
+    ]
+   ]
+  },
+  {
+   "query": 97,
+   "correct": "ice_cube",
+   "rank": 8,
+   "top5": [
+    [
+     "cd_player",
+     0.4772
+    ],
+    [
+     "bottle_opener",
+     0.4565
+    ],
+    [
+     "sailboat",
+     0.4439
+    ],
+    [
+     "modem",
+     0.4138
+    ],
+    [
+     "dreidel",
+     0.4064
+    ]
+   ]
+  },
+  {
+   "query": 98,
+   "correct": "ice_pack",
+   "rank": 44,
+   "top5": [
+    [
+     "turkey",
+     0.4397
+    ],
+    [
+     "dagger",
+     0.4314
+    ],
+    [
+     "manatee",
+     0.4292
+    ],
+    [
+     "muff",
+     0.4282
+    ],
+    [
+     "purse",
+     0.4135
+    ]
+   ]
+  },
+  {
+   "query": 99,
+   "correct": "jeep",
+   "rank": 75,
+   "top5": [
+    [
+     "rug",
+     0.5283
+    ],
+    [
+     "baseball_bat",
+     0.526
+    ],
+    [
+     "cart",
+     0.5076
+    ],
+    [
+     "pajamas",
+     0.5044
+    ],
+    [
+     "strawberry",
+     0.4876
+    ]
+   ]
+  },
+  {
+   "query": 100,
+   "correct": "jelly_bean",
+   "rank": 34,
+   "top5": [
+    [
+     "rug",
+     0.4159
+    ],
+    [
+     "calamari",
+     0.4146
+    ],
+    [
+     "glove",
+     0.3999
+    ],
+    [
+     "jukebox",
+     0.396
+    ],
+    [
+     "dessert",
+     0.3947
+    ]
+   ]
+  },
+  {
+   "query": 101,
+   "correct": "jukebox",
+   "rank": 5,
+   "top5": [
+    [
+     "meatloaf",
+     0.5132
+    ],
+    [
+     "marijuana",
+     0.4993
+    ],
+    [
+     "pepper1",
+     0.4866
+    ],
+    [
+     "bok_choy",
+     0.468
+    ],
+    [
+     "jukebox",
+     0.4506
+    ]
+   ]
+  },
+  {
+   "query": 102,
+   "correct": "kettle",
+   "rank": 26,
+   "top5": [
+    [
+     "ice_cube",
+     0.4842
+    ],
+    [
+     "garlic",
+     0.4635
+    ],
+    [
+     "batter",
+     0.4447
+    ],
+    [
+     "dreidel",
+     0.4346
+    ],
+    [
+     "espresso",
+     0.4336
+    ]
+   ]
+  },
+  {
+   "query": 103,
+   "correct": "kneepad",
+   "rank": 5,
+   "top5": [
+    [
+     "rhinoceros",
+     0.4756
+    ],
+    [
+     "goose",
+     0.4701
+    ],
+    [
+     "volleyball",
+     0.4691
+    ],
+    [
+     "manatee",
+     0.4628
+    ],
+    [
+     "kneepad",
+     0.4605
+    ]
+   ]
+  },
+  {
+   "query": 104,
+   "correct": "ladle",
+   "rank": 6,
+   "top5": [
+    [
+     "laundry_basket",
+     0.3509
+    ],
+    [
+     "espresso",
+     0.3459
+    ],
+    [
+     "paperweight",
+     0.3398
+    ],
+    [
+     "creme_brulee",
+     0.3282
+    ],
+    [
+     "unicycle",
+     0.3165
+    ]
+   ]
+  },
+  {
+   "query": 105,
+   "correct": "lamb",
+   "rank": 131,
+   "top5": [
+    [
+     "goose",
+     0.4952
+    ],
+    [
+     "rhinoceros",
+     0.476
+    ],
+    [
+     "volleyball",
+     0.474
+    ],
+    [
+     "cruise_ship",
+     0.4575
+    ],
+    [
+     "minivan",
+     0.4546
+    ]
+   ]
+  },
+  {
+   "query": 106,
+   "correct": "lampshade",
+   "rank": 141,
+   "top5": [
+    [
+     "cheese",
+     0.4806
+    ],
+    [
+     "table",
+     0.4743
+    ],
+    [
+     "espresso",
+     0.4677
+    ],
+    [
+     "spoon",
+     0.4624
+    ],
+    [
+     "cleaver",
+     0.4588
+    ]
+   ]
+  },
+  {
+   "query": 107,
+   "correct": "laundry_basket",
+   "rank": 1,
+   "top5": [
+    [
+     "laundry_basket",
+     0.495
+    ],
+    [
+     "unicycle",
+     0.4575
+    ],
+    [
+     "face_mask",
+     0.454
+    ],
+    [
+     "dessert",
+     0.452
+    ],
+    [
+     "bike",
+     0.45
+    ]
+   ]
+  },
+  {
+   "query": 108,
+   "correct": "lettuce",
+   "rank": 1,
+   "top5": [
+    [
+     "lettuce",
+     0.4665
+    ],
+    [
+     "walnut",
+     0.4395
+    ],
+    [
+     "bok_choy",
+     0.4048
+    ],
+    [
+     "okra",
+     0.4005
+    ],
+    [
+     "pepper1",
+     0.3973
+    ]
+   ]
+  },
+  {
+   "query": 109,
+   "correct": "lightning_bug",
+   "rank": 14,
+   "top5": [
+    [
+     "dreidel",
+     0.4501
+    ],
+    [
+     "eel",
+     0.4363
+    ],
+    [
+     "punch2",
+     0.4301
+    ],
+    [
+     "goose",
+     0.4112
+    ],
+    [
+     "volleyball",
+     0.4062
+    ]
+   ]
+  },
+  {
+   "query": 110,
+   "correct": "manatee",
+   "rank": 4,
+   "top5": [
+    [
+     "dreidel",
+     0.5404
+    ],
+    [
+     "cleaver",
+     0.5304
+    ],
+    [
+     "chopsticks",
+     0.5276
+    ],
+    [
+     "manatee",
+     0.523
+    ],
+    [
+     "spoon",
+     0.5158
+    ]
+   ]
+  },
+  {
+   "query": 111,
+   "correct": "marijuana",
+   "rank": 2,
+   "top5": [
+    [
+     "lettuce",
+     0.5183
+    ],
+    [
+     "marijuana",
+     0.4913
+    ],
+    [
+     "raspberry",
+     0.4729
+    ],
+    [
+     "basil",
+     0.4538
+    ],
+    [
+     "dragonfly",
+     0.4385
+    ]
+   ]
+  },
+  {
+   "query": 112,
+   "correct": "meatloaf",
+   "rank": 35,
+   "top5": [
+    [
+     "jukebox",
+     0.478
+    ],
+    [
+     "omelet",
+     0.4068
+    ],
+    [
+     "cobra",
+     0.4066
+    ],
+    [
+     "pepper1",
+     0.4016
+    ],
+    [
+     "marijuana",
+     0.3968
+    ]
+   ]
+  },
+  {
+   "query": 113,
+   "correct": "metal_detector",
+   "rank": 2,
+   "top5": [
+    [
+     "dragonfly",
+     0.4854
+    ],
+    [
+     "metal_detector",
+     0.4553
+    ],
+    [
+     "basil",
+     0.4465
+    ],
+    [
+     "wheelchair",
+     0.4437
+    ],
+    [
+     "cart",
+     0.435
+    ]
+   ]
+  },
+  {
+   "query": 114,
+   "correct": "minivan",
+   "rank": 8,
+   "top5": [
+    [
+     "raspberry",
+     0.4199
+    ],
+    [
+     "baseball_bat",
+     0.4153
+    ],
+    [
+     "gopher",
+     0.4146
+    ],
+    [
+     "beaver",
+     0.4142
+    ],
+    [
+     "lamb",
+     0.4066
+    ]
+   ]
+  },
+  {
+   "query": 115,
+   "correct": "modem",
+   "rank": 6,
+   "top5": [
+    [
+     "cd_player",
+     0.495
+    ],
+    [
+     "wok",
+     0.4721
+    ],
+    [
+     "dreidel",
+     0.4686
+    ],
+    [
+     "coat",
+     0.4637
+    ],
+    [
+     "windshield",
+     0.4452
+    ]
+   ]
+  },
+  {
+   "query": 116,
+   "correct": "mosquito",
+   "rank": 57,
+   "top5": [
+    [
+     "dreidel",
+     0.4706
+    ],
+    [
+     "sailboat",
+     0.4426
+    ],
+    [
+     "submarine",
+     0.4424
+    ],
+    [
+     "crumb",
+     0.4391
+    ],
+    [
+     "hoodie",
+     0.4376
+    ]
+   ]
+  },
+  {
+   "query": 117,
+   "correct": "muff",
+   "rank": 5,
+   "top5": [
+    [
+     "bush",
+     0.5308
+    ],
+    [
+     "pocket",
+     0.5041
+    ],
+    [
+     "skateboard",
+     0.4849
+    ],
+    [
+     "slide",
+     0.4825
+    ],
+    [
+     "muff",
+     0.4768
+    ]
+   ]
+  },
+  {
+   "query": 118,
+   "correct": "music_box",
+   "rank": 14,
+   "top5": [
+    [
+     "tick",
+     0.4876
+    ],
+    [
+     "cruise_ship",
+     0.4825
+    ],
+    [
+     "boat",
+     0.4729
+    ],
+    [
+     "lightning_bug",
+     0.4618
+    ],
+    [
+     "cupcake",
+     0.4612
+    ]
+   ]
+  },
+  {
+   "query": 119,
+   "correct": "mussel",
+   "rank": 98,
+   "top5": [
+    [
+     "cart",
+     0.4627
+    ],
+    [
+     "sled",
+     0.4545
+    ],
+    [
+     "wheelchair",
+     0.4505
+    ],
+    [
+     "buggy",
+     0.4498
+    ],
+    [
+     "metal_detector",
+     0.4474
+    ]
+   ]
+  },
+  {
+   "query": 120,
+   "correct": "nightstand",
+   "rank": 9,
+   "top5": [
+    [
+     "windshield",
+     0.5162
+    ],
+    [
+     "coconut",
+     0.4496
+    ],
+    [
+     "purse",
+     0.4358
+    ],
+    [
+     "handbrake",
+     0.4351
+    ],
+    [
+     "drum",
+     0.4283
+    ]
+   ]
+  },
+  {
+   "query": 121,
+   "correct": "okra",
+   "rank": 2,
+   "top5": [
+    [
+     "wheat",
+     0.4286
+    ],
+    [
+     "okra",
+     0.4161
+    ],
+    [
+     "bike",
+     0.4111
+    ],
+    [
+     "cart",
+     0.4081
+    ],
+    [
+     "spatula",
+     0.4032
+    ]
+   ]
+  },
+  {
+   "query": 122,
+   "correct": "omelet",
+   "rank": 36,
+   "top5": [
+    [
+     "marijuana",
+     0.5473
+    ],
+    [
+     "pajamas",
+     0.5107
+    ],
+    [
+     "rug",
+     0.5006
+    ],
+    [
+     "buggy",
+     0.4914
+    ],
+    [
+     "glove",
+     0.4896
+    ]
+   ]
+  },
+  {
+   "query": 123,
+   "correct": "onion",
+   "rank": 14,
+   "top5": [
+    [
+     "seagull",
+     0.4948
+    ],
+    [
+     "duffel_bag",
+     0.4921
+    ],
+    [
+     "ice_cube",
+     0.4892
+    ],
+    [
+     "goose",
+     0.4815
+    ],
+    [
+     "eel",
+     0.4742
+    ]
+   ]
+  },
+  {
+   "query": 124,
+   "correct": "orange",
+   "rank": 16,
+   "top5": [
+    [
+     "wheat",
+     0.5159
+    ],
+    [
+     "goose",
+     0.495
+    ],
+    [
+     "basketball",
+     0.4945
+    ],
+    [
+     "volleyball",
+     0.4818
+    ],
+    [
+     "rhinoceros",
+     0.4702
+    ]
+   ]
+  },
+  {
+   "query": 125,
+   "correct": "orchid",
+   "rank": 39,
+   "top5": [
+    [
+     "balance_beam",
+     0.4088
+    ],
+    [
+     "hammer",
+     0.4073
+    ],
+    [
+     "duffel_bag",
+     0.4027
+    ],
+    [
+     "lamb",
+     0.3984
+    ],
+    [
+     "garlic",
+     0.3982
+    ]
+   ]
+  },
+  {
+   "query": 126,
+   "correct": "ostrich",
+   "rank": 10,
+   "top5": [
+    [
+     "paperweight",
+     0.3884
+    ],
+    [
+     "crumb",
+     0.3714
+    ],
+    [
+     "dessert",
+     0.3671
+    ],
+    [
+     "laundry_basket",
+     0.3661
+    ],
+    [
+     "cordon_bleu",
+     0.364
+    ]
+   ]
+  },
+  {
+   "query": 127,
+   "correct": "pajamas",
+   "rank": 91,
+   "top5": [
+    [
+     "goose",
+     0.4305
+    ],
+    [
+     "basketball",
+     0.4253
+    ],
+    [
+     "kneepad",
+     0.4134
+    ],
+    [
+     "table",
+     0.4046
+    ],
+    [
+     "bassoon",
+     0.4034
+    ]
+   ]
+  },
+  {
+   "query": 128,
+   "correct": "panther",
+   "rank": 33,
+   "top5": [
+    [
+     "cart",
+     0.5596
+    ],
+    [
+     "buggy",
+     0.518
+    ],
+    [
+     "rug",
+     0.4981
+    ],
+    [
+     "pajamas",
+     0.495
+    ],
+    [
+     "strawberry",
+     0.4922
+    ]
+   ]
+  },
+  {
+   "query": 129,
+   "correct": "paperweight",
+   "rank": 2,
+   "top5": [
+    [
+     "onion",
+     0.3713
+    ],
+    [
+     "paperweight",
+     0.3708
+    ],
+    [
+     "crumb",
+     0.3617
+    ],
+    [
+     "orchid",
+     0.3617
+    ],
+    [
+     "coffeemaker",
+     0.3495
+    ]
+   ]
+  },
+  {
+   "query": 130,
+   "correct": "pear",
+   "rank": 21,
+   "top5": [
+    [
+     "cashew",
+     0.4515
+    ],
+    [
+     "beaver",
+     0.4314
+    ],
+    [
+     "lettuce",
+     0.4064
+    ],
+    [
+     "chest2",
+     0.3882
+    ],
+    [
+     "basil",
+     0.3867
+    ]
+   ]
+  },
+  {
+   "query": 131,
+   "correct": "pepper1",
+   "rank": 45,
+   "top5": [
+    [
+     "dessert",
+     0.4134
+    ],
+    [
+     "bok_choy",
+     0.4043
+    ],
+    [
+     "cordon_bleu",
+     0.4025
+    ],
+    [
+     "scallop",
+     0.4003
+    ],
+    [
+     "popcorn",
+     0.398
+    ]
+   ]
+  },
+  {
+   "query": 132,
+   "correct": "pheasant",
+   "rank": 19,
+   "top5": [
+    [
+     "seaweed",
+     0.3765
+    ],
+    [
+     "chopsticks",
+     0.3652
+    ],
+    [
+     "pickax",
+     0.3521
+    ],
+    [
+     "fork",
+     0.3478
+    ],
+    [
+     "lettuce",
+     0.3436
+    ]
+   ]
+  },
+  {
+   "query": 133,
+   "correct": "pickax",
+   "rank": 27,
+   "top5": [
+    [
+     "cruise_ship",
+     0.4316
+    ],
+    [
+     "tongs",
+     0.4249
+    ],
+    [
+     "sailboat",
+     0.4046
+    ],
+    [
+     "rhinoceros",
+     0.404
+    ],
+    [
+     "punch2",
+     0.3952
+    ]
+   ]
+  },
+  {
+   "query": 134,
+   "correct": "pie",
+   "rank": 14,
+   "top5": [
+    [
+     "dessert",
+     0.4725
+    ],
+    [
+     "dragonfly",
+     0.4724
+    ],
+    [
+     "volleyball",
+     0.4514
+    ],
+    [
+     "orchid",
+     0.441
+    ],
+    [
+     "onion",
+     0.4388
+    ]
+   ]
+  },
+  {
+   "query": 135,
+   "correct": "pigeon",
+   "rank": 12,
+   "top5": [
+    [
+     "crumb",
+     0.3691
+    ],
+    [
+     "orchid",
+     0.3689
+    ],
+    [
+     "cordon_bleu",
+     0.3423
+    ],
+    [
+     "basil",
+     0.3366
+    ],
+    [
+     "dessert",
+     0.336
+    ]
+   ]
+  },
+  {
+   "query": 136,
+   "correct": "piglet",
+   "rank": 12,
+   "top5": [
+    [
+     "ice_pack",
+     0.4939
+    ],
+    [
+     "pocket",
+     0.4862
+    ],
+    [
+     "onion",
+     0.4785
+    ],
+    [
+     "bush",
+     0.4707
+    ],
+    [
+     "duffel_bag",
+     0.4681
+    ]
+   ]
+  },
+  {
+   "query": 137,
+   "correct": "pocket",
+   "rank": 6,
+   "top5": [
+    [
+     "crib",
+     0.4899
+    ],
+    [
+     "chest2",
+     0.4459
+    ],
+    [
+     "dessert",
+     0.4459
+    ],
+    [
+     "cart",
+     0.4412
+    ],
+    [
+     "sled",
+     0.4327
+    ]
+   ]
+  },
+  {
+   "query": 138,
+   "correct": "pocketknife",
+   "rank": 6,
+   "top5": [
+    [
+     "tool",
+     0.4615
+    ],
+    [
+     "music_box",
+     0.4591
+    ],
+    [
+     "sleeping_bag",
+     0.4557
+    ],
+    [
+     "tape_recorder",
+     0.4512
+    ],
+    [
+     "snowshoe",
+     0.4436
+    ]
+   ]
+  },
+  {
+   "query": 139,
+   "correct": "popcorn",
+   "rank": 8,
+   "top5": [
+    [
+     "metal_detector",
+     0.4661
+    ],
+    [
+     "marijuana",
+     0.4331
+    ],
+    [
+     "dessert",
+     0.4243
+    ],
+    [
+     "glove",
+     0.4217
+    ],
+    [
+     "bike",
+     0.416
+    ]
+   ]
+  },
+  {
+   "query": 140,
+   "correct": "popsicle",
+   "rank": 101,
+   "top5": [
+    [
+     "tool",
+     0.3868
+    ],
+    [
+     "cashew",
+     0.3843
+    ],
+    [
+     "mussel",
+     0.3653
+    ],
+    [
+     "metal_detector",
+     0.3543
+    ],
+    [
+     "calamari",
+     0.3443
+    ]
+   ]
+  },
+  {
+   "query": 141,
+   "correct": "possum",
+   "rank": 3,
+   "top5": [
+    [
+     "gopher",
+     0.5282
+    ],
+    [
+     "lamb",
+     0.483
+    ],
+    [
+     "possum",
+     0.473
+    ],
+    [
+     "beaver",
+     0.4673
+    ],
+    [
+     "antelope",
+     0.4605
+    ]
+   ]
+  },
+  {
+   "query": 142,
+   "correct": "pretzel",
+   "rank": 82,
+   "top5": [
+    [
+     "rug",
+     0.5396
+    ],
+    [
+     "cart",
+     0.5251
+    ],
+    [
+     "wallpaper",
+     0.5103
+    ],
+    [
+     "strawberry",
+     0.5055
+    ],
+    [
+     "bench",
+     0.4951
+    ]
+   ]
+  },
+  {
+   "query": 143,
+   "correct": "pug",
+   "rank": 56,
+   "top5": [
+    [
+     "sailboat",
+     0.4443
+    ],
+    [
+     "ice_cube",
+     0.4297
+    ],
+    [
+     "dreidel",
+     0.4053
+    ],
+    [
+     "ferry",
+     0.4046
+    ],
+    [
+     "baton4",
+     0.3997
+    ]
+   ]
+  },
+  {
+   "query": 144,
+   "correct": "punch2",
+   "rank": 26,
+   "top5": [
+    [
+     "brace",
+     0.4235
+    ],
+    [
+     "onion",
+     0.4177
+    ],
+    [
+     "ostrich",
+     0.417
+    ],
+    [
+     "bullet",
+     0.406
+    ],
+    [
+     "dagger",
+     0.404
+    ]
+   ]
+  },
+  {
+   "query": 145,
+   "correct": "purse",
+   "rank": 33,
+   "top5": [
+    [
+     "creme_brulee",
+     0.3779
+    ],
+    [
+     "ladle",
+     0.3737
+    ],
+    [
+     "batter",
+     0.3712
+    ],
+    [
+     "espresso",
+     0.3619
+    ],
+    [
+     "onion",
+     0.3591
+    ]
+   ]
+  },
+  {
+   "query": 146,
+   "correct": "radish",
+   "rank": 6,
+   "top5": [
+    [
+     "bug",
+     0.462
+    ],
+    [
+     "onion",
+     0.4589
+    ],
+    [
+     "ice_pack",
+     0.4543
+    ],
+    [
+     "dessert",
+     0.4525
+    ],
+    [
+     "okra",
+     0.4449
+    ]
+   ]
+  },
+  {
+   "query": 147,
+   "correct": "raspberry",
+   "rank": 1,
+   "top5": [
+    [
+     "raspberry",
+     0.4856
+    ],
+    [
+     "lettuce",
+     0.4676
+    ],
+    [
+     "okra",
+     0.4341
+    ],
+    [
+     "scallop",
+     0.4272
+    ],
+    [
+     "walnut",
+     0.4231
+    ]
+   ]
+  },
+  {
+   "query": 148,
+   "correct": "recorder",
+   "rank": 18,
+   "top5": [
+    [
+     "batter",
+     0.4588
+    ],
+    [
+     "handbrake",
+     0.4509
+    ],
+    [
+     "paperweight",
+     0.4464
+    ],
+    [
+     "ladle",
+     0.435
+    ],
+    [
+     "pickax",
+     0.4345
+    ]
+   ]
+  },
+  {
+   "query": 149,
+   "correct": "rhinoceros",
+   "rank": 1,
+   "top5": [
+    [
+     "rhinoceros",
+     0.479
+    ],
+    [
+     "sailboat",
+     0.4672
+    ],
+    [
+     "seagull",
+     0.4609
+    ],
+    [
+     "ice_cube",
+     0.4438
+    ],
+    [
+     "goose",
+     0.4437
+    ]
+   ]
+  },
+  {
+   "query": 150,
+   "correct": "robot",
+   "rank": 23,
+   "top5": [
+    [
+     "vise",
+     0.5314
+    ],
+    [
+     "walnut",
+     0.5079
+    ],
+    [
+     "snowshoe",
+     0.5016
+    ],
+    [
+     "rooster",
+     0.5013
+    ],
+    [
+     "wheelchair",
+     0.4944
+    ]
+   ]
+  },
+  {
+   "query": 151,
+   "correct": "rooster",
+   "rank": 80,
+   "top5": [
+    [
+     "cart",
+     0.4996
+    ],
+    [
+     "golf_cart",
+     0.4988
+    ],
+    [
+     "buggy",
+     0.4876
+    ],
+    [
+     "ice_pack",
+     0.4843
+    ],
+    [
+     "pajamas",
+     0.4746
+    ]
+   ]
+  },
+  {
+   "query": 152,
+   "correct": "rug",
+   "rank": 42,
+   "top5": [
+    [
+     "bread",
+     0.4658
+    ],
+    [
+     "t-shirt",
+     0.4649
+    ],
+    [
+     "nightstand",
+     0.4525
+    ],
+    [
+     "pocket",
+     0.4491
+    ],
+    [
+     "coffeemaker",
+     0.4322
+    ]
+   ]
+  },
+  {
+   "query": 153,
+   "correct": "sailboat",
+   "rank": 1,
+   "top5": [
+    [
+     "sailboat",
+     0.502
+    ],
+    [
+     "folder",
+     0.4481
+    ],
+    [
+     "t-shirt",
+     0.4435
+    ],
+    [
+     "punch2",
+     0.4259
+    ],
+    [
+     "freezer",
+     0.4255
+    ]
+   ]
+  },
+  {
+   "query": 154,
+   "correct": "sandal",
+   "rank": 76,
+   "top5": [
+    [
+     "dessert",
+     0.4211
+    ],
+    [
+     "rug",
+     0.4171
+    ],
+    [
+     "walnut",
+     0.409
+    ],
+    [
+     "pie",
+     0.407
+    ],
+    [
+     "popcorn",
+     0.4024
+    ]
+   ]
+  },
+  {
+   "query": 155,
+   "correct": "sandpaper",
+   "rank": 22,
+   "top5": [
+    [
+     "crib",
+     0.4847
+    ],
+    [
+     "paperweight",
+     0.4465
+    ],
+    [
+     "onion",
+     0.439
+    ],
+    [
+     "laundry_basket",
+     0.4369
+    ],
+    [
+     "okra",
+     0.4357
+    ]
+   ]
+  },
+  {
+   "query": 156,
+   "correct": "sausage",
+   "rank": 5,
+   "top5": [
+    [
+     "cupcake",
+     0.5024
+    ],
+    [
+     "banana",
+     0.4827
+    ],
+    [
+     "turkey",
+     0.4817
+    ],
+    [
+     "tape_recorder",
+     0.4771
+    ],
+    [
+     "sausage",
+     0.4766
+    ]
+   ]
+  },
+  {
+   "query": 157,
+   "correct": "scallion",
+   "rank": 30,
+   "top5": [
+    [
+     "caterpillar",
+     0.4285
+    ],
+    [
+     "onion",
+     0.4163
+    ],
+    [
+     "duffel_bag",
+     0.4076
+    ],
+    [
+     "creme_brulee",
+     0.3991
+    ],
+    [
+     "volleyball",
+     0.3967
+    ]
+   ]
+  },
+  {
+   "query": 158,
+   "correct": "scallop",
+   "rank": 2,
+   "top5": [
+    [
+     "raspberry",
+     0.5047
+    ],
+    [
+     "scallop",
+     0.5004
+    ],
+    [
+     "bok_choy",
+     0.4425
+    ],
+    [
+     "lettuce",
+     0.4405
+    ],
+    [
+     "popcorn",
+     0.44
+    ]
+   ]
+  },
+  {
+   "query": 159,
+   "correct": "scooter",
+   "rank": 2,
+   "top5": [
+    [
+     "folder",
+     0.54
+    ],
+    [
+     "scooter",
+     0.4814
+    ],
+    [
+     "stethoscope",
+     0.4713
+    ],
+    [
+     "freezer",
+     0.445
+    ],
+    [
+     "ladle",
+     0.4181
+    ]
+   ]
+  },
+  {
+   "query": 160,
+   "correct": "seagull",
+   "rank": 28,
+   "top5": [
+    [
+     "skateboard",
+     0.4881
+    ],
+    [
+     "balance_beam",
+     0.4549
+    ],
+    [
+     "dagger",
+     0.4457
+    ],
+    [
+     "espresso",
+     0.4358
+    ],
+    [
+     "pickax",
+     0.4323
+    ]
+   ]
+  },
+  {
+   "query": 161,
+   "correct": "seaweed",
+   "rank": 1,
+   "top5": [
+    [
+     "seaweed",
+     0.3999
+    ],
+    [
+     "windshield",
+     0.3983
+    ],
+    [
+     "purse",
+     0.3855
+    ],
+    [
+     "coconut",
+     0.376
+    ],
+    [
+     "ice_cube",
+     0.3746
+    ]
+   ]
+  },
+  {
+   "query": 162,
+   "correct": "seed",
+   "rank": 35,
+   "top5": [
+    [
+     "bike",
+     0.5553
+    ],
+    [
+     "tiara",
+     0.5241
+    ],
+    [
+     "rug",
+     0.5217
+    ],
+    [
+     "cart",
+     0.5087
+    ],
+    [
+     "glove",
+     0.5037
+    ]
+   ]
+  },
+  {
+   "query": 163,
+   "correct": "skateboard",
+   "rank": 12,
+   "top5": [
+    [
+     "popsicle",
+     0.4658
+    ],
+    [
+     "tube_top",
+     0.4582
+    ],
+    [
+     "laundry_basket",
+     0.4555
+    ],
+    [
+     "face_mask",
+     0.4411
+    ],
+    [
+     "spatula",
+     0.4222
+    ]
+   ]
+  },
+  {
+   "query": 164,
+   "correct": "sled",
+   "rank": 44,
+   "top5": [
+    [
+     "ice_pack",
+     0.4749
+    ],
+    [
+     "unicycle",
+     0.4605
+    ],
+    [
+     "glove",
+     0.4497
+    ],
+    [
+     "onion",
+     0.4366
+    ],
+    [
+     "golf_cart",
+     0.4326
+    ]
+   ]
+  },
+  {
+   "query": 165,
+   "correct": "sleeping_bag",
+   "rank": 25,
+   "top5": [
+    [
+     "cart",
+     0.4902
+    ],
+    [
+     "buggy",
+     0.4556
+    ],
+    [
+     "marijuana",
+     0.4479
+    ],
+    [
+     "beaver",
+     0.4395
+    ],
+    [
+     "glove",
+     0.4385
+    ]
+   ]
+  },
+  {
+   "query": 166,
+   "correct": "slide",
+   "rank": 5,
+   "top5": [
+    [
+     "ice_pack",
+     0.4969
+    ],
+    [
+     "gondola",
+     0.4531
+    ],
+    [
+     "wheat",
+     0.4332
+    ],
+    [
+     "bassoon",
+     0.4331
+    ],
+    [
+     "slide",
+     0.433
+    ]
+   ]
+  },
+  {
+   "query": 167,
+   "correct": "slingshot",
+   "rank": 68,
+   "top5": [
+    [
+     "robot",
+     0.363
+    ],
+    [
+     "goose",
+     0.3584
+    ],
+    [
+     "laundry_basket",
+     0.3564
+    ],
+    [
+     "fork",
+     0.356
+    ],
+    [
+     "popcorn",
+     0.3516
+    ]
+   ]
+  },
+  {
+   "query": 168,
+   "correct": "snowshoe",
+   "rank": 2,
+   "top5": [
+    [
+     "glove",
+     0.5569
+    ],
+    [
+     "snowshoe",
+     0.5474
+    ],
+    [
+     "bike",
+     0.5298
+    ],
+    [
+     "walnut",
+     0.5251
+    ],
+    [
+     "cobra",
+     0.5233
+    ]
+   ]
+  },
+  {
+   "query": 169,
+   "correct": "spatula",
+   "rank": 10,
+   "top5": [
+    [
+     "onion",
+     0.4355
+    ],
+    [
+     "recorder",
+     0.434
+    ],
+    [
+     "pajamas",
+     0.4054
+    ],
+    [
+     "tape_recorder",
+     0.4014
+    ],
+    [
+     "sandpaper",
+     0.401
+    ]
+   ]
+  },
+  {
+   "query": 170,
+   "correct": "spoon",
+   "rank": 21,
+   "top5": [
+    [
+     "egg",
+     0.458
+    ],
+    [
+     "recorder",
+     0.4435
+    ],
+    [
+     "batter",
+     0.4384
+    ],
+    [
+     "creme_brulee",
+     0.4348
+    ],
+    [
+     "table",
+     0.4334
+    ]
+   ]
+  },
+  {
+   "query": 171,
+   "correct": "station_wagon",
+   "rank": 16,
+   "top5": [
+    [
+     "dreidel",
+     0.4648
+    ],
+    [
+     "egg",
+     0.4569
+    ],
+    [
+     "bush",
+     0.4507
+    ],
+    [
+     "chaps",
+     0.4359
+    ],
+    [
+     "purse",
+     0.4334
+    ]
+   ]
+  },
+  {
+   "query": 172,
+   "correct": "stethoscope",
+   "rank": 3,
+   "top5": [
+    [
+     "sailboat",
+     0.4685
+    ],
+    [
+     "flamingo",
+     0.4507
+    ],
+    [
+     "stethoscope",
+     0.4475
+    ],
+    [
+     "crab",
+     0.4474
+    ],
+    [
+     "goose",
+     0.4386
+    ]
+   ]
+  },
+  {
+   "query": 173,
+   "correct": "strawberry",
+   "rank": 5,
+   "top5": [
+    [
+     "pajamas",
+     0.4474
+    ],
+    [
+     "rug",
+     0.4469
+    ],
+    [
+     "jukebox",
+     0.4221
+    ],
+    [
+     "ice_pack",
+     0.4196
+    ],
+    [
+     "strawberry",
+     0.4075
+    ]
+   ]
+  },
+  {
+   "query": 174,
+   "correct": "submarine",
+   "rank": 18,
+   "top5": [
+    [
+     "wok",
+     0.4441
+    ],
+    [
+     "ladle",
+     0.4289
+    ],
+    [
+     "cleaver",
+     0.4165
+    ],
+    [
+     "modem",
+     0.4052
+    ],
+    [
+     "backscratcher",
+     0.3995
+    ]
+   ]
+  },
+  {
+   "query": 175,
+   "correct": "suit",
+   "rank": 3,
+   "top5": [
+    [
+     "muff",
+     0.4382
+    ],
+    [
+     "dagger",
+     0.3983
+    ],
+    [
+     "suit",
+     0.3951
+    ],
+    [
+     "cupcake",
+     0.3926
+    ],
+    [
+     "tick",
+     0.388
+    ]
+   ]
+  },
+  {
+   "query": 176,
+   "correct": "t-shirt",
+   "rank": 17,
+   "top5": [
+    [
+     "stethoscope",
+     0.4724
+    ],
+    [
+     "folder",
+     0.452
+    ],
+    [
+     "scooter",
+     0.4323
+    ],
+    [
+     "television",
+     0.401
+    ],
+    [
+     "punch2",
+     0.3943
+    ]
+   ]
+  },
+  {
+   "query": 177,
+   "correct": "table",
+   "rank": 14,
+   "top5": [
+    [
+     "punch2",
+     0.358
+    ],
+    [
+     "ladle",
+     0.3555
+    ],
+    [
+     "espresso",
+     0.3548
+    ],
+    [
+     "onion",
+     0.3315
+    ],
+    [
+     "cleaver",
+     0.326
+    ]
+   ]
+  },
+  {
+   "query": 178,
+   "correct": "taillight",
+   "rank": 22,
+   "top5": [
+    [
+     "crumb",
+     0.4171
+    ],
+    [
+     "kettle",
+     0.3944
+    ],
+    [
+     "paperweight",
+     0.3936
+    ],
+    [
+     "orchid",
+     0.3936
+    ],
+    [
+     "laundry_basket",
+     0.3898
+    ]
+   ]
+  },
+  {
+   "query": 179,
+   "correct": "tape_recorder",
+   "rank": 13,
+   "top5": [
+    [
+     "bush",
+     0.5127
+    ],
+    [
+     "chest2",
+     0.5032
+    ],
+    [
+     "wallpaper",
+     0.47
+    ],
+    [
+     "pocket",
+     0.4611
+    ],
+    [
+     "rug",
+     0.446
+    ]
+   ]
+  },
+  {
+   "query": 180,
+   "correct": "television",
+   "rank": 72,
+   "top5": [
+    [
+     "flamingo",
+     0.4312
+    ],
+    [
+     "t-shirt",
+     0.43
+    ],
+    [
+     "paperweight",
+     0.4206
+    ],
+    [
+     "ladle",
+     0.4101
+    ],
+    [
+     "crumb",
+     0.4089
+    ]
+   ]
+  },
+  {
+   "query": 181,
+   "correct": "tiara",
+   "rank": 1,
+   "top5": [
+    [
+     "tiara",
+     0.4004
+    ],
+    [
+     "ice_pack",
+     0.3966
+    ],
+    [
+     "tube_top",
+     0.3955
+    ],
+    [
+     "popsicle",
+     0.3675
+    ],
+    [
+     "jelly_bean",
+     0.3497
+    ]
+   ]
+  },
+  {
+   "query": 182,
+   "correct": "tick",
+   "rank": 31,
+   "top5": [
+    [
+     "dragonfly",
+     0.4142
+    ],
+    [
+     "volleyball",
+     0.4017
+    ],
+    [
+     "orchid",
+     0.3833
+    ],
+    [
+     "espresso",
+     0.3808
+    ],
+    [
+     "onion",
+     0.374
+    ]
+   ]
+  },
+  {
+   "query": 183,
+   "correct": "tomato_sauce",
+   "rank": 76,
+   "top5": [
+    [
+     "espresso",
+     0.4746
+    ],
+    [
+     "egg",
+     0.4576
+    ],
+    [
+     "windshield",
+     0.444
+    ],
+    [
+     "nightstand",
+     0.4302
+    ],
+    [
+     "modem",
+     0.4218
+    ]
+   ]
+  },
+  {
+   "query": 184,
+   "correct": "tongs",
+   "rank": 2,
+   "top5": [
+    [
+     "dagger",
+     0.4632
+    ],
+    [
+     "tongs",
+     0.4508
+    ],
+    [
+     "bottle_opener",
+     0.4451
+    ],
+    [
+     "chopsticks",
+     0.4113
+    ],
+    [
+     "pickax",
+     0.4069
+    ]
+   ]
+  },
+  {
+   "query": 185,
+   "correct": "tool",
+   "rank": 1,
+   "top5": [
+    [
+     "tool",
+     0.4563
+    ],
+    [
+     "cordon_bleu",
+     0.4335
+    ],
+    [
+     "mosquito",
+     0.4197
+    ],
+    [
+     "ferry",
+     0.4099
+    ],
+    [
+     "orchid",
+     0.4011
+    ]
+   ]
+  },
+  {
+   "query": 186,
+   "correct": "top_hat",
+   "rank": 8,
+   "top5": [
+    [
+     "bottle_opener",
+     0.4663
+    ],
+    [
+     "wok",
+     0.4592
+    ],
+    [
+     "hummingbird",
+     0.4579
+    ],
+    [
+     "dagger",
+     0.4514
+    ],
+    [
+     "baton4",
+     0.4379
+    ]
+   ]
+  },
+  {
+   "query": 187,
+   "correct": "treadmill",
+   "rank": 14,
+   "top5": [
+    [
+     "dragonfly",
+     0.4745
+    ],
+    [
+     "music_box",
+     0.4451
+    ],
+    [
+     "basil",
+     0.4352
+    ],
+    [
+     "balance_beam",
+     0.4331
+    ],
+    [
+     "coffeemaker",
+     0.4283
+    ]
+   ]
+  },
+  {
+   "query": 188,
+   "correct": "tube_top",
+   "rank": 96,
+   "top5": [
+    [
+     "t-shirt",
+     0.473
+    ],
+    [
+     "duffel_bag",
+     0.4535
+    ],
+    [
+     "onion",
+     0.4528
+    ],
+    [
+     "goose",
+     0.4493
+    ],
+    [
+     "flamingo",
+     0.4385
+    ]
+   ]
+  },
+  {
+   "query": 189,
+   "correct": "turkey",
+   "rank": 37,
+   "top5": [
+    [
+     "cobra",
+     0.4125
+    ],
+    [
+     "hammer",
+     0.4074
+    ],
+    [
+     "spatula",
+     0.402
+    ],
+    [
+     "popcorn",
+     0.3981
+    ],
+    [
+     "dragonfly",
+     0.3923
+    ]
+   ]
+  },
+  {
+   "query": 190,
+   "correct": "unicycle",
+   "rank": 19,
+   "top5": [
+    [
+     "sandal",
+     0.4897
+    ],
+    [
+     "kneepad",
+     0.4585
+    ],
+    [
+     "goose",
+     0.4449
+    ],
+    [
+     "basketball",
+     0.4377
+    ],
+    [
+     "caterpillar",
+     0.4342
+    ]
+   ]
+  },
+  {
+   "query": 191,
+   "correct": "vise",
+   "rank": 2,
+   "top5": [
+    [
+     "robot",
+     0.5036
+    ],
+    [
+     "vise",
+     0.4845
+    ],
+    [
+     "grasshopper",
+     0.4766
+    ],
+    [
+     "lightning_bug",
+     0.4563
+    ],
+    [
+     "bonnet",
+     0.4512
+    ]
+   ]
+  },
+  {
+   "query": 192,
+   "correct": "volleyball",
+   "rank": 1,
+   "top5": [
+    [
+     "volleyball",
+     0.5012
+    ],
+    [
+     "duffel_bag",
+     0.4491
+    ],
+    [
+     "onion",
+     0.4465
+    ],
+    [
+     "music_box",
+     0.4327
+    ],
+    [
+     "coffeemaker",
+     0.4232
+    ]
+   ]
+  },
+  {
+   "query": 193,
+   "correct": "wallpaper",
+   "rank": 7,
+   "top5": [
+    [
+     "slingshot",
+     0.4751
+    ],
+    [
+     "sandpaper",
+     0.4234
+    ],
+    [
+     "bread",
+     0.4168
+    ],
+    [
+     "scallion",
+     0.4164
+    ],
+    [
+     "table",
+     0.4153
+    ]
+   ]
+  },
+  {
+   "query": 194,
+   "correct": "walnut",
+   "rank": 41,
+   "top5": [
+    [
+     "rug",
+     0.4707
+    ],
+    [
+     "cart",
+     0.466
+    ],
+    [
+     "raspberry",
+     0.4655
+    ],
+    [
+     "baseball_bat",
+     0.4608
+    ],
+    [
+     "boat",
+     0.4584
+    ]
+   ]
+  },
+  {
+   "query": 195,
+   "correct": "wheat",
+   "rank": 14,
+   "top5": [
+    [
+     "t-shirt",
+     0.499
+    ],
+    [
+     "chopsticks",
+     0.4776
+    ],
+    [
+     "brace",
+     0.4633
+    ],
+    [
+     "nightstand",
+     0.4436
+    ],
+    [
+     "dragonfly",
+     0.4434
+    ]
+   ]
+  },
+  {
+   "query": 196,
+   "correct": "wheelchair",
+   "rank": 26,
+   "top5": [
+    [
+     "cupcake",
+     0.4672
+    ],
+    [
+     "coffeemaker",
+     0.459
+    ],
+    [
+     "dragonfly",
+     0.4539
+    ],
+    [
+     "purse",
+     0.4492
+    ],
+    [
+     "nightstand",
+     0.441
+    ]
+   ]
+  },
+  {
+   "query": 197,
+   "correct": "windshield",
+   "rank": 18,
+   "top5": [
+    [
+     "station_wagon",
+     0.3898
+    ],
+    [
+     "minivan",
+     0.3854
+    ],
+    [
+     "skateboard",
+     0.3797
+    ],
+    [
+     "muff",
+     0.3702
+    ],
+    [
+     "pocket",
+     0.3697
+    ]
+   ]
+  },
+  {
+   "query": 198,
+   "correct": "wine",
+   "rank": 20,
+   "top5": [
+    [
+     "glove",
+     0.5207
+    ],
+    [
+     "cart",
+     0.4798
+    ],
+    [
+     "highchair",
+     0.4791
+    ],
+    [
+     "sandal",
+     0.4757
+    ],
+    [
+     "bike",
+     0.4735
+    ]
+   ]
+  },
+  {
+   "query": 199,
+   "correct": "wok",
+   "rank": 1,
+   "top5": [
+    [
+     "wok",
+     0.5485
+    ],
+    [
+     "cd_player",
+     0.501
+    ],
+    [
+     "cleaver",
+     0.4781
+    ],
+    [
+     "baton4",
+     0.4726
+    ],
+    [
+     "bottle_opener",
+     0.4524
+    ]
+   ]
+  }
+ ]
+}
