@@ -1,0 +1,354 @@
+ROUND 16: locked confirmation on fresh decoders, calibration draws and query draws (people 2-10)
+  seed 2025 t2: gate max |diff| vs Round 10 seed 2025 zero / anchor (k 500, s4R4) over 3 draws: 4.97e-07; G2 [l21|l31|l41, s 1.5]; gamma G3d 2 (edge: False); anchor cos to G* G0 0.788, Gstar 1.000, G2 0.834, G3d 0.840, G3dp 0.834, G3c 0.834
+  seed 2025 t3: gate max |diff| vs Round 10 seed 2025 zero / anchor (k 500, s4R4) over 3 draws: 2.48e-07; G2 [l21|l31|l40.5, s 1.5]; gamma G3d 2 (edge: False); anchor cos to G* G0 0.780, Gstar 1.000, G2 0.827, G3d 0.833, G3dp 0.828, G3c 0.826
+  seed 2027 t2: gate max |diff| vs Round 10 seed 2027 zero / anchor (k 500, s4R4) over 3 draws: 4.97e-07; G2 [l21|l31|l40.5, s 1.5]; gamma G3d 1.5 (edge: False); anchor cos to G* G0 0.799, Gstar 1.000, G2 0.845, G3d 0.852, G3dp 0.847, G3c 0.845
+  seed 2027 t3: gate max |diff| vs Round 10 seed 2027 zero / anchor (k 500, s4R4) over 3 draws: 1.24e-07; G2 [l21|l31|l40.5, s 1.5]; gamma G3d 1.5 (edge: False); anchor cos to G* G0 0.788, Gstar 1.000, G2 0.835, G3d 0.842, G3dp 0.836, G3c 0.835
+  seed 2027 t4: gate max |diff| vs Round 10 seed 2027 zero / anchor (k 500, s4R4) over 3 draws: 1.24e-07; G2 [l21|l31|l40.5, s 1.5]; gamma G3d 2 (edge: False); anchor cos to G* G0 0.807, Gstar 1.000, G2 0.852, G3d 0.858, G3dp 0.853, G3c 0.852
+  seed 2027 t5: gate max |diff| vs Round 10 seed 2027 zero / anchor (k 500, s4R4) over 3 draws: 2.48e-07; G2 [l21|l31|l41, s 1.5]; gamma G3d 1.5 (edge: False); anchor cos to G* G0 0.798, Gstar 1.000, G2 0.844, G3d 0.850, G3dp 0.844, G3c 0.843
+  seed 2027 t6: gate max |diff| vs Round 10 seed 2027 zero / anchor (k 500, s4R4) over 3 draws: 7.45e-07; G2 [l21|l31|l40.5, s 1.5]; gamma G3d 2 (edge: False); anchor cos to G* G0 0.792, Gstar 1.000, G2 0.841, G3d 0.847, G3dp 0.841, G3c 0.840
+  seed 2027 t7: gate max |diff| vs Round 10 seed 2027 zero / anchor (k 500, s4R4) over 3 draws: 2.48e-07; G2 [l21|l31|l40.5, s 1.5]; gamma G3d 2 (edge: False); anchor cos to G* G0 0.802, Gstar 1.000, G2 0.847, G3d 0.854, G3dp 0.847, G3c 0.846
+  seed 2027 t8: gate max |diff| vs Round 10 seed 2027 zero / anchor (k 500, s4R4) over 3 draws: 2.48e-07; G2 [l21|l31|l40.5, s 1.5]; gamma G3d 2 (edge: False); anchor cos to G* G0 0.795, Gstar 1.000, G2 0.842, G3d 0.849, G3dp 0.843, G3c 0.842
+  seed 2027 t9: gate max |diff| vs Round 10 seed 2027 zero / anchor (k 500, s4R4) over 3 draws: 2.48e-07; G2 [l21|l31|l40.5, s 1.5]; gamma G3d 2 (edge: False); anchor cos to G* G0 0.806, Gstar 1.000, G2 0.852, G3d 0.858, G3dp 0.851, G3c 0.852
+  seed 2027 t10: gate max |diff| vs Round 10 seed 2027 zero / anchor (k 500, s4R4) over 3 draws: 4.97e-07; G2 [l21|l31|l40.5, s 1.5]; gamma G3d 2 (edge: False); anchor cos to G* G0 0.802, Gstar 1.000, G2 0.847, G3d 0.855, G3dp 0.849, G3c 0.847
+
+seed 2027, s4R4, cos: top-1 % (rows = gallery x method, columns = calibration images)
+k                 100    500
+gallery method              
+G0      lf       8.94   9.36
+        rot     10.38  12.96
+        zero     9.17   9.28
+G2      lf      12.41  13.06
+        rot     14.42  17.80
+        zero    12.40  12.88
+G3d     lf      13.36  13.86
+        rot     15.47  18.85
+        zero    13.29  13.48
+G3dp    zero    12.56  12.94
+G3c     zero    12.37  12.88
+Gstar   lf      18.21  19.17
+        rot     21.36  27.17
+        zero    17.74  18.19
+
+seed 2027, s4R1, cos: top-1 % (rows = gallery x method, columns = calibration images)
+k                100   500
+gallery method            
+G0      lf      3.75  3.84
+        rot     4.22  4.85
+        zero    3.68  3.65
+G2      lf      4.50  4.65
+        rot     5.24  6.58
+        zero    4.40  4.57
+G3d     lf      4.57  4.73
+        rot     5.25  6.77
+        zero    4.46  4.41
+G3dp    zero    4.27  4.35
+G3c     zero    4.43  4.64
+Gstar   lf      6.39  6.77
+        rot     7.18  9.04
+        zero    6.12  6.22
+
+seed 2027, s4R20, cos: top-1 % (rows = gallery x method, columns = calibration images)
+k                 100    500
+gallery method              
+G0      lf      14.92  15.80
+        rot     17.47  21.44
+        zero    14.89  15.48
+G2      lf      20.74  21.98
+        rot     24.83  30.02
+        zero    21.00  22.31
+G3d     lf      22.66  23.65
+        rot     26.40  32.74
+        zero    22.38  23.44
+G3dp    zero    20.80  22.11
+G3c     zero    20.91  22.28
+Gstar   lf      33.96  36.28
+        rot     41.32  50.81
+        zero    32.38  34.30
+
+seed 2027, bench, cos: top-1 % (rows = gallery x method, columns = calibration images)
+k                 100    500
+gallery method              
+G0      lf      18.09  18.85
+        rot     21.77  26.52
+        zero    17.91  18.61
+G2      lf      25.00  26.50
+        rot     30.34  37.61
+        zero    25.88  27.33
+G3d     lf      26.62  27.87
+        rot     32.78  39.93
+        zero    26.86  28.44
+G3dp    zero    25.91  27.24
+G3c     zero    25.92  27.30
+Gstar   lf      42.44  45.35
+        rot     52.16  62.91
+        zero    41.42  43.39
+
+seed 2025, s4R4, cos: top-1 % (rows = gallery x method, columns = calibration images)
+k                 100    500
+gallery method              
+G0      lf       9.43   9.47
+        rot     11.17  13.42
+        zero    10.13  10.11
+G2      lf      11.63  12.67
+        rot     13.75  17.06
+        zero    12.77  12.53
+G3d     lf      12.20  13.33
+        rot     14.47  18.78
+        zero    13.67  13.89
+G3dp    zero    12.92  12.64
+G3c     zero    12.83  12.61
+Gstar   lf      16.77  17.67
+        rot     20.65  25.19
+        zero    17.87  17.81
+
+seed 2025, s4R1, cos: top-1 % (rows = gallery x method, columns = calibration images)
+k                100   500
+gallery method            
+G0      lf      3.82  4.06
+        rot     4.22  4.75
+        zero    3.87  3.94
+G2      lf      4.95  4.86
+        rot     5.83  6.53
+        zero    4.58  4.47
+G3d     lf      5.52  5.50
+        rot     6.30  6.86
+        zero    5.33  5.22
+G3dp    zero    4.87  4.78
+G3c     zero    4.62  4.56
+Gstar   lf      6.52  6.47
+        rot     7.13  9.00
+        zero    5.57  5.42
+
+seed 2025, s4R20, cos: top-1 % (rows = gallery x method, columns = calibration images)
+k                 100    500
+gallery method              
+G0      lf      12.80  12.83
+        rot     16.20  21.58
+        zero    13.20  13.50
+G2      lf      17.45  17.33
+        rot     20.85  28.67
+        zero    18.20  18.42
+G3d     lf      18.35  20.08
+        rot     23.60  32.25
+        zero    20.10  20.17
+G3dp    zero    18.30  18.50
+G3c     zero    18.35  18.67
+Gstar   lf      31.95  32.00
+        rot     39.60  46.33
+        zero    31.80  32.50
+
+seed 2025, bench, cos: top-1 % (rows = gallery x method, columns = calibration images)
+k                 100    500
+gallery method              
+G0      lf      14.55  14.08
+        rot     18.90  25.75
+        zero    16.05  15.67
+G2      lf      19.85  20.08
+        rot     27.40  35.50
+        zero    21.70  21.92
+G3d     lf      22.85  23.25
+        rot     29.55  38.17
+        zero    23.65  24.08
+G3dp    zero    21.80  22.33
+G3c     zero    21.60  21.75
+Gstar   lf      36.50  37.17
+        rot     47.45  58.67
+        zero    36.70  37.33
+
+seed both, s4R4, cos: top-1 % (rows = gallery x method, columns = calibration images)
+k                 100    500
+gallery method              
+G0      lf       8.98   9.43
+        rot     10.43  12.94
+        zero     9.25   9.35
+G2      lf      12.43  13.19
+        rot     14.43  17.82
+        zero    12.39  12.81
+G3d     lf      13.38  14.01
+        rot     15.51  18.97
+        zero    13.32  13.52
+G3dp    zero    12.58  12.91
+G3c     zero    12.36  12.81
+Gstar   lf      18.15  19.19
+        rot     21.37  27.09
+        zero    17.80  18.16
+
+seed both, s4R1, cos: top-1 % (rows = gallery x method, columns = calibration images)
+k                100   500
+gallery method            
+G0      lf      3.72  3.82
+        rot     4.15  4.81
+        zero    3.61  3.59
+G2      lf      4.51  4.65
+        rot     5.22  6.53
+        zero    4.40  4.53
+G3d     lf      4.64  4.82
+        rot     5.26  6.77
+        zero    4.48  4.44
+G3dp    zero    4.31  4.38
+G3c     zero    4.44  4.60
+Gstar   lf      6.35  6.72
+        rot     7.15  9.02
+        zero    6.04  6.09
+
+seed both, s4R20, cos: top-1 % (rows = gallery x method, columns = calibration images)
+k                 100    500
+gallery method              
+G0      lf      14.96  15.82
+        rot     17.52  21.50
+        zero    14.91  15.52
+G2      lf      20.90  22.13
+        rot     24.91  30.24
+        zero    21.01  22.31
+G3d     lf      22.69  23.95
+        rot     26.68  33.09
+        zero    22.41  23.47
+G3dp    zero    20.90  22.16
+G3c     zero    20.93  22.34
+Gstar   lf      34.23  36.50
+        rot     41.57  50.78
+        zero    32.47  34.31
+
+seed both, bench, cos: top-1 % (rows = gallery x method, columns = calibration images)
+k                 100    500
+gallery method              
+G0      lf      18.14  18.81
+        rot     21.81  26.63
+        zero    17.97  18.58
+G2      lf      25.04  26.44
+        rot     30.54  37.60
+        zero    25.83  27.31
+G3d     lf      26.82  28.06
+        rot     33.04  40.07
+        zero    27.01  28.54
+G3dp    zero    25.97  27.24
+G3c     zero    25.86  27.30
+Gstar   lf      42.53  45.31
+        rot     52.44  62.81
+        zero    41.54  43.47
+
+====================================================================================================
+CONFIRMATORY: seed 2027, s4R4, cos (Holm over five)
+  [PRIMARY] H1 G2 - G0, zero labels: mean +3.59 (95% CI +2.49 to +4.91), +9/0:0/-0, sign p=0.0039 (non-ties), Wilcoxon p=0.0039, LOPO +3.02 to +3.86
+     per person: t2:+2.833, t3:+4.222, t4:+1.444, t5:+2.389, t6:+1.833, t7:+4.556, t8:+4.000, t9:+2.889, t10:+8.167
+  [PRIMARY] H2 G3d - G2, zero labels: mean +0.60 (95% CI +0.02 to +1.23), +6/0:0/-3, sign p=0.5078 (non-ties), Wilcoxon p=0.1641, LOPO +0.39 to +0.74
+     per person: t2:+1.222, t3:-0.278, t4:-0.333, t5:+0.222, t6:+0.500, t7:-0.444, t8:+1.778, t9:+0.444, t10:+2.333
+  [PRIMARY] H3 G2: rot - zero, k = 500: mean +4.93 (95% CI +3.17 to +6.54), +8/0:0/-1, sign p=0.0391 (non-ties), Wilcoxon p=0.0078, LOPO +4.52 to +5.59
+     per person: t2:-0.389, t3:+8.056, t4:+4.000, t5:+3.500, t6:+6.389, t7:+6.333, t8:+8.167, t9:+2.444, t10:+5.833
+  [PRIMARY] H4 rot gain on G2 - on G0, k = 500: mean +1.25 (95% CI +0.51 to +2.16), +8/0:0/-1, sign p=0.0391 (non-ties), Wilcoxon p=0.0117, LOPO +0.90 to +1.45
+     per person: t2:-0.333, t3:+0.056, t4:+1.722, t5:+0.444, t6:+4.111, t7:+0.500, t8:+2.111, t9:+1.222, t10:+1.444
+  [PRIMARY] H5 rot on G3d - rot on G0, k = 500: mean +5.89 (95% CI +4.34 to +7.68), +9/0:0/-0, sign p=0.0039 (non-ties), Wilcoxon p=0.0039, LOPO +5.20 to +6.22
+     per person: t2:+3.278, t3:+5.056, t4:+3.611, t5:+3.722, t6:+7.722, t7:+5.111, t8:+8.778, t9:+4.333, t10:+11.389
+  HOLM: {'H1': 0.0195, 'H5': 0.0195, 'H3': 0.0234, 'H4': 0.0234, 'H2': 0.1641}
+  H1: +3.59 (Rounds 14-15: +3.64) -> CONFIRMED
+  H2: +0.60 (Rounds 14-15: +1.36) -> not confirmed
+  H3: +4.93 (Rounds 14-15: +5.50) -> CONFIRMED
+  H4: +1.25 (Rounds 14-15: +1.88) -> CONFIRMED
+  H5: +5.89 (new) -> CONFIRMED
+  secondary:
+  full system (G3d + rot, k = 500) - G0 with no calibration: mean +9.56 (95% CI +6.88 to +12.20), +9/0:0/-0, sign p=0.0039 (non-ties), Wilcoxon p=0.0039, LOPO +8.78 to +10.35
+     per person: t2:+3.222, t3:+13.056, t4:+5.889, t5:+6.778, t6:+10.000, t7:+10.944, t8:+14.833, t9:+5.556, t10:+15.778
+  rot on G3d - rot on G0, k = 100: mean +5.09 (95% CI +3.56 to +7.21), +9/0:0/-0, sign p=0.0039 (non-ties), Wilcoxon p=0.0039, LOPO +4.14 to +5.36
+     per person: t2:+2.933, t3:+3.900, t4:+3.133, t5:+3.233, t6:+4.633, t7:+4.000, t8:+7.233, t9:+4.033, t10:+12.700
+  G2: rot - zero, k = 100: mean +2.01 (95% CI +1.09 to +2.87), +8/0:0/-1, sign p=0.0391 (non-ties), Wilcoxon p=0.0117, LOPO +1.74 to +2.37
+     per person: t2:-0.800, t3:+2.233, t4:+0.767, t5:+1.833, t6:+2.433, t7:+2.367, t8:+4.200, t9:+1.433, t10:+3.667
+  G3d: rot - zero, k = 500: mean +5.36 (95% CI +3.30 to +7.27), +8/0:0/-1, sign p=0.0391 (non-ties), Wilcoxon p=0.0078, LOPO +4.90 to +6.14
+     per person: t2:-0.833, t3:+9.111, t4:+4.778, t5:+4.167, t6:+7.667, t7:+6.833, t8:+9.056, t9:+2.222, t10:+5.278
+  G3d: label-free - zero, k = 500: mean +0.38 (95% CI -0.46 to +1.15), +7/0:0/-2, sign p=0.1797 (non-ties), Wilcoxon p=0.2617, LOPO +0.13 to +0.70
+     per person: t2:-2.167, t3:-0.833, t4:+0.944, t5:+0.833, t6:+0.333, t7:+0.389, t8:+2.389, t9:+0.167, t10:+1.389
+  G3d - G3c (DINOv2 vs a second CLIP fit): mean +0.60 (95% CI +0.12 to +1.11), +6/0:0/-3, sign p=0.5078 (non-ties), Wilcoxon p=0.0742, LOPO +0.43 to +0.72
+     per person: t2:+0.944, t3:-0.167, t4:-0.333, t5:+0.278, t6:+0.778, t7:-0.222, t8:+1.611, t9:+0.556, t10:+2.000
+  G3d - G3dp (DINOv2 grids vs pooled): mean +0.54 (95% CI +0.07 to +1.03), +6/0:1/-2, sign p=0.2891 (non-ties), Wilcoxon p=0.1094, LOPO +0.40 to +0.69
+     per person: t2:+0.944, t3:+0.444, t4:+0.222, t5:-0.056, t6:+0.500, t7:+0.000, t8:+1.722, t9:-0.611, t10:+1.722
+  full system - G0 zero, s4R1: mean +3.11 (95% CI +2.07 to +4.20), +9/0:0/-0, sign p=0.0039 (non-ties), Wilcoxon p=0.0039, LOPO +2.78 to +3.40
+     per person: t2:+1.667, t3:+2.889, t4:+2.333, t5:+1.556, t6:+3.000, t7:+4.556, t8:+5.444, t9:+0.778, t10:+5.778
+  full system - G0 zero, s4R20: mean +17.26 (95% CI +13.87 to +20.44), +9/0:0/-0, sign p=0.0039 (non-ties), Wilcoxon p=0.0039, LOPO +16.44 to +18.42
+     per person: t2:+8.000, t3:+23.833, t4:+12.833, t5:+13.833, t6:+18.333, t7:+18.167, t8:+22.000, t9:+14.500, t10:+23.833
+  full system - G0 zero, bench: mean +21.31 (95% CI +17.80 to +24.78), +9/0:0/-0, sign p=0.0039 (non-ties), Wilcoxon p=0.0039, LOPO +20.04 to +22.69
+     per person: t2:+10.333, t3:+31.500, t4:+18.667, t5:+24.167, t6:+22.833, t7:+20.500, t8:+23.833, t9:+20.000, t10:+20.000
+  H5 with batch CSLS: mean +6.90 (95% CI +5.32 to +8.49), +9/0:0/-0, sign p=0.0039 (non-ties), Wilcoxon p=0.0039, LOPO +6.40 to +7.37
+     per person: t2:+6.111, t3:+6.667, t4:+4.500, t5:+3.167, t6:+8.111, t7:+7.500, t8:+10.389, t9:+4.722, t10:+10.944
+
+====================================================================================================
+REPLICATION: seed 2025, s4R4, cos (Holm over five)
+  H1 G2 - G0, zero labels: mean +2.42 (95% CI +2.06 to +2.78), +2/0:0/-0, sign p=0.5000 (non-ties), Wilcoxon p=0.5000, LOPO +2.06 to +2.78
+     per person: t2:+2.056, t3:+2.778
+  H2 G3d - G2, zero labels: mean +1.36 (95% CI +1.11 to +1.61), +2/0:0/-0, sign p=0.5000 (non-ties), Wilcoxon p=0.5000, LOPO +1.11 to +1.61
+     per person: t2:+1.611, t3:+1.111
+  H3 G2: rot - zero, k = 500: mean +4.53 (95% CI +0.39 to +8.67), +2/0:0/-0, sign p=0.5000 (non-ties), Wilcoxon p=0.5000, LOPO +0.39 to +8.67
+     per person: t2:+0.389, t3:+8.667
+  H4 rot gain on G2 - on G0, k = 500: mean +1.22 (95% CI +0.56 to +1.89), +2/0:0/-0, sign p=0.5000 (non-ties), Wilcoxon p=0.5000, LOPO +0.56 to +1.89
+     per person: t2:+0.556, t3:+1.889
+  H5 rot on G3d - rot on G0, k = 500: mean +5.36 (95% CI +4.11 to +6.61), +2/0:0/-0, sign p=0.5000 (non-ties), Wilcoxon p=0.5000, LOPO +4.11 to +6.61
+     per person: t2:+4.111, t3:+6.611
+  HOLM: {'H1': 1.0, 'H2': 1.0, 'H3': 1.0, 'H4': 1.0, 'H5': 1.0}
+  H1: +2.42 (Rounds 14-15: +3.64) -> not confirmed
+  H2: +1.36 (Rounds 14-15: +1.36) -> not confirmed
+  H3: +4.53 (Rounds 14-15: +5.50) -> not confirmed
+  H4: +1.22 (Rounds 14-15: +1.88) -> not confirmed
+  H5: +5.36 (new) -> not confirmed
+  secondary:
+  full system (G3d + rot, k = 500) - G0 with no calibration: mean +8.67 (95% CI +3.94 to +13.39), +2/0:0/-0, sign p=0.5000 (non-ties), Wilcoxon p=0.5000, LOPO +3.94 to +13.39
+     per person: t2:+3.944, t3:+13.389
+  rot on G3d - rot on G0, k = 100: mean +3.30 (95% CI +1.90 to +4.70), +2/0:0/-0, sign p=0.5000 (non-ties), Wilcoxon p=0.5000, LOPO +1.90 to +4.70
+     per person: t2:+1.900, t3:+4.700
+  G2: rot - zero, k = 100: mean +0.98 (95% CI -1.03 to +3.00), +1/0:0/-1, sign p=1.0000 (non-ties), Wilcoxon p=1.0000, LOPO -1.03 to +3.00
+     per person: t2:-1.033, t3:+3.000
+  G3d: rot - zero, k = 500: mean +4.89 (95% CI +0.28 to +9.50), +2/0:0/-0, sign p=0.5000 (non-ties), Wilcoxon p=0.5000, LOPO +0.28 to +9.50
+     per person: t2:+0.278, t3:+9.500
+  G3d: label-free - zero, k = 500: mean -0.56 (95% CI -0.78 to -0.33), +0/0:0/-2, sign p=0.5000 (non-ties), Wilcoxon p=0.5000, LOPO -0.78 to -0.33
+     per person: t2:-0.778, t3:-0.333
+  G3d - G3c (DINOv2 vs a second CLIP fit): mean +1.28 (95% CI +1.00 to +1.56), +2/0:0/-0, sign p=0.5000 (non-ties), Wilcoxon p=0.5000, LOPO +1.00 to +1.56
+     per person: t2:+1.556, t3:+1.000
+  G3d - G3dp (DINOv2 grids vs pooled): mean +1.25 (95% CI +0.89 to +1.61), +2/0:0/-0, sign p=0.5000 (non-ties), Wilcoxon p=0.5000, LOPO +0.89 to +1.61
+     per person: t2:+1.611, t3:+0.889
+  full system - G0 zero, s4R1: mean +2.92 (95% CI +2.33 to +3.50), +2/0:0/-0, sign p=0.5000 (non-ties), Wilcoxon p=0.5000, LOPO +2.33 to +3.50
+     per person: t2:+2.333, t3:+3.500
+  full system - G0 zero, s4R20: mean +18.75 (95% CI +8.67 to +28.83), +2/0:0/-0, sign p=0.5000 (non-ties), Wilcoxon p=0.5000, LOPO +8.67 to +28.83
+     per person: t2:+8.667, t3:+28.833
+  full system - G0 zero, bench: mean +22.50 (95% CI +11.17 to +33.83), +2/0:0/-0, sign p=0.5000 (non-ties), Wilcoxon p=0.5000, LOPO +11.17 to +33.83
+     per person: t2:+11.167, t3:+33.833
+  H5 with batch CSLS: mean +6.17 (95% CI +5.72 to +6.61), +2/0:0/-0, sign p=0.5000 (non-ties), Wilcoxon p=0.5000, LOPO +5.72 to +6.61
+     per person: t2:+5.722, t3:+6.611
+
+====================================================================================================
+POOLED (per-person mean of both seeds): seed both, s4R4, cos (Holm over five)
+  H1 G2 - G0, zero labels: mean +3.47 (95% CI +2.39 to +4.81), +9/0:0/-0, sign p=0.0039 (non-ties), Wilcoxon p=0.0039, LOPO +2.88 to +3.72
+     per person: t2:+2.444, t3:+3.500, t4:+1.444, t5:+2.389, t6:+1.833, t7:+4.556, t8:+4.000, t9:+2.889, t10:+8.167
+  H2 G3d - G2, zero labels: mean +0.70 (95% CI +0.14 to +1.29), +7/0:0/-2, sign p=0.1797 (non-ties), Wilcoxon p=0.0742, LOPO +0.50 to +0.85
+     per person: t2:+1.417, t3:+0.417, t4:-0.333, t5:+0.222, t6:+0.500, t7:-0.444, t8:+1.778, t9:+0.444, t10:+2.333
+  H3 G2: rot - zero, k = 500: mean +5.00 (95% CI +3.30 to +6.61), +8/0:0/-1, sign p=0.0391 (non-ties), Wilcoxon p=0.0078, LOPO +4.58 to +5.63
+     per person: t2:-0.000, t3:+8.361, t4:+4.000, t5:+3.500, t6:+6.389, t7:+6.333, t8:+8.167, t9:+2.444, t10:+5.833
+  H4 rot gain on G2 - on G0, k = 500: mean +1.40 (95% CI +0.75 to +2.23), +9/0:0/-0, sign p=0.0039 (non-ties), Wilcoxon p=0.0039, LOPO +1.07 to +1.57
+     per person: t2:+0.111, t3:+0.972, t4:+1.722, t5:+0.444, t6:+4.111, t7:+0.500, t8:+2.111, t9:+1.222, t10:+1.444
+  H5 rot on G3d - rot on G0, k = 500: mean +6.02 (95% CI +4.48 to +7.77), +9/0:0/-0, sign p=0.0039 (non-ties), Wilcoxon p=0.0039, LOPO +5.35 to +6.32
+     per person: t2:+3.694, t3:+5.833, t4:+3.611, t5:+3.722, t6:+7.722, t7:+5.111, t8:+8.778, t9:+4.333, t10:+11.389
+  HOLM: {'H1': 0.0195, 'H4': 0.0195, 'H5': 0.0195, 'H3': 0.0195, 'H2': 0.0742}
+  H1: +3.47 (Rounds 14-15: +3.64) -> CONFIRMED
+  H2: +0.70 (Rounds 14-15: +1.36) -> not confirmed
+  H3: +5.00 (Rounds 14-15: +5.50) -> CONFIRMED
+  H4: +1.40 (Rounds 14-15: +1.88) -> CONFIRMED
+  H5: +6.02 (new) -> CONFIRMED
+  secondary:
+  full system (G3d + rot, k = 500) - G0 with no calibration: mean +9.62 (95% CI +6.98 to +12.25), +9/0:0/-0, sign p=0.0039 (non-ties), Wilcoxon p=0.0039, LOPO +8.85 to +10.37
+     per person: t2:+3.583, t3:+13.222, t4:+5.889, t5:+6.778, t6:+10.000, t7:+10.944, t8:+14.833, t9:+5.556, t10:+15.778
+  rot on G3d - rot on G0, k = 100: mean +5.08 (95% CI +3.51 to +7.22), +9/0:0/-0, sign p=0.0039 (non-ties), Wilcoxon p=0.0039, LOPO +4.12 to +5.41
+     per person: t2:+2.417, t3:+4.300, t4:+3.133, t5:+3.233, t6:+4.633, t7:+4.000, t8:+7.233, t9:+4.033, t10:+12.700
+  G2: rot - zero, k = 100: mean +2.04 (95% CI +1.08 to +2.92), +8/0:0/-1, sign p=0.0391 (non-ties), Wilcoxon p=0.0117, LOPO +1.77 to +2.41
+     per person: t2:-0.917, t3:+2.617, t4:+0.767, t5:+1.833, t6:+2.433, t7:+2.367, t8:+4.200, t9:+1.433, t10:+3.667
+  G3d: rot - zero, k = 500: mean +5.45 (95% CI +3.48 to +7.32), +8/0:0/-1, sign p=0.0391 (non-ties), Wilcoxon p=0.0078, LOPO +4.97 to +6.16
+     per person: t2:-0.278, t3:+9.306, t4:+4.778, t5:+4.167, t6:+7.667, t7:+6.833, t8:+9.056, t9:+2.222, t10:+5.278
+  G3d: label-free - zero, k = 500: mean +0.49 (95% CI -0.20 to +1.17), +7/0:0/-2, sign p=0.1797 (non-ties), Wilcoxon p=0.2500, LOPO +0.25 to +0.73
+     per person: t2:-1.472, t3:-0.583, t4:+0.944, t5:+0.833, t6:+0.333, t7:+0.389, t8:+2.389, t9:+0.167, t10:+1.389
+  G3d - G3c (DINOv2 vs a second CLIP fit): mean +0.70 (95% CI +0.23 to +1.19), +7/0:0/-2, sign p=0.1797 (non-ties), Wilcoxon p=0.0273, LOPO +0.54 to +0.83
+     per person: t2:+1.250, t3:+0.417, t4:-0.333, t5:+0.278, t6:+0.778, t7:-0.222, t8:+1.611, t9:+0.556, t10:+2.000
+  G3d - G3dp (DINOv2 grids vs pooled): mean +0.60 (95% CI +0.11 to +1.10), +6/0:1/-2, sign p=0.2891 (non-ties), Wilcoxon p=0.0781, LOPO +0.47 to +0.76
+     per person: t2:+1.278, t3:+0.667, t4:+0.222, t5:-0.056, t6:+0.500, t7:+0.000, t8:+1.722, t9:-0.611, t10:+1.722
+  full system - G0 zero, s4R1: mean +3.18 (95% CI +2.16 to +4.25), +9/0:0/-0, sign p=0.0039 (non-ties), Wilcoxon p=0.0039, LOPO +2.86 to +3.48
+     per person: t2:+2.000, t3:+3.194, t4:+2.333, t5:+1.556, t6:+3.000, t7:+4.556, t8:+5.444, t9:+0.778, t10:+5.778
+  full system - G0 zero, s4R20: mean +17.57 (95% CI +14.06 to +21.06), +9/0:0/-0, sign p=0.0039 (non-ties), Wilcoxon p=0.0039, LOPO +16.48 to +18.73
+     per person: t2:+8.333, t3:+26.333, t4:+12.833, t5:+13.833, t6:+18.333, t7:+18.167, t8:+22.000, t9:+14.500, t10:+23.833
+  full system - G0 zero, bench: mean +21.49 (95% CI +17.93 to +25.15), +9/0:0/-0, sign p=0.0039 (non-ties), Wilcoxon p=0.0039, LOPO +20.09 to +22.83
+     per person: t2:+10.750, t3:+32.667, t4:+18.667, t5:+24.167, t6:+22.833, t7:+20.500, t8:+23.833, t9:+20.000, t10:+20.000
+  H5 with batch CSLS: mean +6.88 (95% CI +5.30 to +8.47), +9/0:0/-0, sign p=0.0039 (non-ties), Wilcoxon p=0.0039, LOPO +6.37 to +7.34
+     per person: t2:+5.917, t3:+6.639, t4:+4.500, t5:+3.167, t6:+8.111, t7:+7.500, t8:+10.389, t9:+4.722, t10:+10.944
