@@ -1,0 +1,16 @@
+{
+ "target": 3,
+ "gate": "max |diff| vs Round 16 (G0, G2; zero, rot) over 512 cells: 2.98e-06",
+ "minutes": 11.5,
+ "categories": [
+  "animal",
+  "clothing",
+  "food",
+  "tool",
+  "weapon"
+ ],
+ "erasure_rank": 4,
+ "n_test_labelled": 96,
+ "w_G2": "l21|l31|l40.5",
+ "s_G2": 1.5
+}
