@@ -13,6 +13,10 @@ ROUND 17: whose rotation, which recipe, what to predict, and within-category ran
   r17b_t04.csv: 87.1 min; gates: max |diff| vs Round 16 (G0, G2; zero, rot) over 512 cells: 7.11e-15
   r17b_t05.csv: 83.1 min; gates: max |diff| vs Round 16 (G0, G2; zero, rot) over 512 cells: 7.11e-15
   r17b_t06.csv: 81.0 min; gates: max |diff| vs Round 16 (G0, G2; zero, rot) over 512 cells: 7.11e-15
+  r17b_t07.csv: 82.1 min; gates: max |diff| vs Round 16 (G0, G2; zero, rot) over 512 cells: 7.11e-15
+  r17b_t08.csv: 80.8 min; gates: max |diff| vs Round 16 (G0, G2; zero, rot) over 512 cells: 3.55e-15
+  r17b_t09.csv: 78.7 min; gates: max |diff| vs Round 16 (G0, G2; zero, rot) over 512 cells: 7.11e-15
+  r17b_t10.csv: 88.5 min; gates: max |diff| vs Round 16 (G0, G2; zero, rot) over 512 cells: 7.11e-15
 
 ====================================================================================================
 E0: does the rotation have to be the person's own? (seed 2026)
@@ -165,79 +169,79 @@ E2: what should the gallery predict? (seed 2027)
 s4R4: top-1 % (A = EEG waveform scored by correlation; B = waveform through the decoder; C = embedding; f = clip / g1; star = measured)
 k                0      100    500
 gallery method                    
-A_clip  off      NaN   3.05   2.93
-        raw     3.13    NaN    NaN
-A_g1    off      NaN   3.48   3.60
-        raw     3.53    NaN    NaN
-Astar   off      NaN   6.05   6.08
-        raw     6.37    NaN    NaN
-B_clip  rot      NaN   8.13   9.18
-        zero     NaN   7.53   7.56
-B_g1    rot      NaN   9.89  11.39
-        zero     NaN   9.53   9.62
-Bstar   rot      NaN  17.71  20.83
-        zero     NaN  15.97  16.17
-C_clip  rot      NaN   9.57  12.00
-        zero     NaN   8.81   8.89
-C_g1    rot      NaN  11.24  14.37
-        zero     NaN  10.13  10.07
-G0      rot      NaN   9.58  11.99
-        zero     NaN   8.81   8.89
-G2      rot      NaN  12.57  15.74
-        zero     NaN  11.28  11.43
-Gstar   rot      NaN  18.51  23.53
-        zero     NaN  15.78  16.00
+A_clip  off      NaN   3.19   3.17
+        raw     3.22    NaN    NaN
+A_g1    off      NaN   4.01   4.10
+        raw     3.85    NaN    NaN
+Astar   off      NaN   6.46   6.59
+        raw     6.24    NaN    NaN
+B_clip  rot      NaN   8.97  10.38
+        zero     NaN   8.12   8.21
+B_g1    rot      NaN  11.00  13.01
+        zero     NaN   9.93  10.06
+Bstar   rot      NaN  21.43  25.25
+        zero     NaN  18.80  19.19
+C_clip  rot      NaN  10.38  12.96
+        zero     NaN   9.17   9.28
+C_g1    rot      NaN  12.80  15.95
+        zero     NaN  10.96  11.23
+G0      rot      NaN  10.38  12.95
+        zero     NaN   9.17   9.28
+G2      rot      NaN  14.42  17.80
+        zero     NaN  12.40  12.88
+Gstar   rot      NaN  21.36  27.17
+        zero     NaN  17.74  18.19
 
 bench: top-1 % (A = EEG waveform scored by correlation; B = waveform through the decoder; C = embedding; f = clip / g1; star = measured)
-k                0      100    500
-gallery method                    
-A_clip  off      NaN   8.62  10.13
-        raw      7.0    NaN    NaN
-A_g1    off      NaN  11.98  13.60
-        raw     10.8    NaN    NaN
-Astar   off      NaN  26.92  30.30
-        raw     21.2    NaN    NaN
-B_clip  rot      NaN  16.92  20.50
-        zero     NaN  15.38  16.63
-B_g1    rot      NaN  23.14  28.23
-        zero     NaN  20.66  21.33
-Bstar   rot      NaN  47.62  55.60
-        zero     NaN  41.88  43.50
-C_clip  rot      NaN  20.36  25.63
-        zero     NaN  16.38  17.30
-C_g1    rot      NaN  25.22  31.67
-        zero     NaN  20.68  20.50
-G0      rot      NaN  20.36  25.63
-        zero     NaN  16.38  17.30
-G2      rot      NaN  28.14  36.90
-        zero     NaN  24.42  24.83
-Gstar   rot      NaN  48.52  60.80
-        zero     NaN  39.12  40.07
+k                 0      100    500
+gallery method                     
+A_clip  off       NaN   9.54  10.70
+        raw      7.67    NaN    NaN
+A_g1    off       NaN  13.07  14.39
+        raw     10.72    NaN    NaN
+Astar   off       NaN  30.24  34.48
+        raw     21.94    NaN    NaN
+B_clip  rot       NaN  18.72  22.41
+        zero      NaN  16.86  17.94
+B_g1    rot       NaN  25.23  29.78
+        zero      NaN  21.53  22.57
+Bstar   rot       NaN  52.99  60.54
+        zero      NaN  45.93  47.87
+C_clip  rot       NaN  21.77  26.52
+        zero      NaN  17.91  18.61
+C_g1    rot       NaN  26.78  32.15
+        zero      NaN  21.96  22.78
+G0      rot       NaN  21.77  26.52
+        zero      NaN  17.91  18.61
+G2      rot       NaN  30.34  37.61
+        zero      NaN  25.88  27.33
+Gstar   rot       NaN  52.16  62.91
+        zero      NaN  41.42  43.39
 
 E2 PRIMARY (Holm over two; two-sided)
-  [PRIMARY] E2-H1 B_clip - C_clip, zero labels, s4R4, cos: mean -1.33 (95% CI -2.83 to +0.36), +1/0:0/-4, sign p=0.3750 (non-ties), Wilcoxon p=0.1875, LOPO -2.06 to -0.82
-     per person: t2:-3.389, t3:-0.167, t4:-1.944, t5:+1.556, t6:-2.722
-  [PRIMARY] E2-H2 C_clip - A_clip_off, zero labels, s4R4: mean +5.96 (95% CI +2.06 to +10.22), +5/0:0/-0, sign p=0.0625 (non-ties), Wilcoxon p=0.0625, LOPO +4.24 to +7.29
-     per person: t2:+12.833, t3:+0.611, t4:+3.722, t5:+2.667, t6:+9.944
-  HOLM: {'H2': np.float64(0.125), 'H1': np.float64(0.1875)}
+  [PRIMARY] E2-H1 B_clip - C_clip, zero labels, s4R4, cos: mean -1.07 (95% CI -2.10 to -0.02), +3/0:0/-6, sign p=0.5078 (non-ties), Wilcoxon p=0.1289, LOPO -1.40 to -0.78
+     per person: t2:-3.389, t3:-0.167, t4:-1.944, t5:+1.556, t6:-2.722, t7:+0.111, t8:-2.556, t9:+0.444, t10:-1.000
+  [PRIMARY] E2-H2 C_clip - A_clip_off, zero labels, s4R4: mean +6.12 (95% CI +3.67 to +8.75), +9/0:0/-0, sign p=0.0039 (non-ties), Wilcoxon p=0.0039, LOPO +5.28 to +6.81
+     per person: t2:+12.833, t3:+0.611, t4:+3.722, t5:+2.667, t6:+9.944, t7:+3.611, t8:+6.278, t9:+4.722, t10:+10.667
+  HOLM: {'H2': np.float64(0.0078), 'H1': np.float64(0.1289)}
   secondary:
-  B_clip - C_clip, after the k = 500 rotation: mean -2.82 (95% CI -3.93 to -1.67), +0/0:0/-5, sign p=0.0625 (non-ties), Wilcoxon p=0.0625, LOPO -3.31 to -2.33
-     per person: t2:-4.778, t3:-3.111, t4:-2.556, t5:-0.889, t6:-2.778
-  B_g1 - C_g1, zero labels: mean -0.44 (95% CI -1.14 to +0.18), +1/0:0/-4, sign p=0.3750 (non-ties), Wilcoxon p=0.3125, LOPO -0.71 to -0.11
-     per person: t2:-1.778, t3:-0.111, t4:-0.722, t5:-0.222, t6:+0.611
-  B_g1 - C_g1, after rotation: mean -2.98 (95% CI -3.39 to -2.56), +0/0:0/-5, sign p=0.0625 (non-ties), Wilcoxon p=0.0625, LOPO -3.17 to -2.79
   z = (r_plus - mn) / se
 
-  C_g1 - A_g1_off, zero labels: mean +6.47 (95% CI +2.68 to +10.73), +5/0:0/-0, sign p=0.0625 (non-ties), Wilcoxon p=0.0625, LOPO +4.65 to +7.87
-     per person: t2:+13.722, t3:+0.833, t4:+3.222, t5:+5.278, t6:+9.278
-  C_clip - G0 (same target, Round 14 vs Round 8 ridge): mean +0.00 (95% CI +0.00 to +0.00), +0/0:5/-0, sign p=1.0000 (non-ties), Wilcoxon p=1.0000, LOPO +0.00 to +0.00
-     per person: t2:+0.000, t3:+0.000, t4:+0.000, t5:+0.000, t6:+0.000
-  G2 - C_g1 (the spatial head): mean +1.37 (95% CI +0.66 to +2.12), +5/0:0/-0, sign p=0.0625 (non-ties), Wilcoxon p=0.0625, LOPO +1.07 to +1.69
-     per person: t2:+1.278, t3:+2.556, t4:+1.111, t5:+0.056, t6:+1.833
-  Bstar - Gstar (decoder of the mean waveform vs mean of decoder outputs, measured): mean +0.17 (95% CI -0.46 to +0.78), +3/0:0/-2, sign p=1.0000 (non-ties), Wilcoxon p=0.6250, LOPO -0.06 to +0.47
-     per person: t2:-1.056, t3:-0.056, t4:+0.111, t5:+0.778, t6:+1.056
-  Astar - A_clip_off (waveform headroom): mean +3.14 (95% CI +1.96 to +4.20), +5/0:0/-0, sign p=0.0625 (non-ties), Wilcoxon p=0.0625, LOPO +2.81 to +3.72
-     per person: t2:+3.222, t3:+4.500, t4:+4.389, t5:+0.833, t6:+2.778
+     per person: t2:-4.778, t3:-3.111, t4:-2.556, t5:-0.889, t6:-2.778, t7:-1.333, t8:-3.778, t9:-0.389, t10:-3.611
+  B_g1 - C_g1, zero labels: mean -1.17 (95% CI -2.40 to -0.20), +1/0:0/-8, sign p=0.0391 (non-ties), Wilcoxon p=0.0391, LOPO -1.39 to -0.64
+     per person: t2:-1.778, t3:-0.111, t4:-0.722, t5:-0.222, t6:+0.611, t7:-0.333, t8:-2.444, t9:-0.111, t10:-5.389
+  B_g1 - C_g1, after rotation: mean -2.94 (95% CI -4.25 to -1.59), +1/0:0/-8, sign p=0.0391 (non-ties), Wilcoxon p=0.0117, LOPO -3.42 to -2.47
+     per person: t2:-2.722, t3:-3.722, t4:-3.167, t5:-2.222, t6:-3.056, t7:+0.889, t8:-4.944, t9:-0.833, t10:-6.667
+  C_g1 - A_g1_off, zero labels: mean +7.12 (95% CI +4.43 to +10.04), +9/0:0/-0, sign p=0.0039 (non-ties), Wilcoxon p=0.0039, LOPO +6.24 to +7.91
+     per person: t2:+13.722, t3:+0.833, t4:+3.222, t5:+5.278, t6:+9.278, t7:+5.889, t8:+7.167, t9:+4.556, t10:+14.167
+  C_clip - G0 (same target, Round 14 vs Round 8 ridge): mean +0.00 (95% CI +0.00 to +0.00), +0/0:9/-0, sign p=1.0000 (non-ties), Wilcoxon p=1.0000, LOPO +0.00 to +0.00
+     per person: t2:+0.000, t3:+0.000, t4:+0.000, t5:+0.000, t6:+0.000, t7:+0.000, t8:+0.000, t9:+0.000, t10:+0.000
+  G2 - C_g1 (the spatial head): mean +1.65 (95% CI +1.11 to +2.10), +9/0:0/-0, sign p=0.0039 (non-ties), Wilcoxon p=0.0039, LOPO +1.53 to +1.85
+     per person: t2:+1.278, t3:+2.556, t4:+1.111, t5:+0.056, t6:+1.833, t7:+2.278, t8:+1.833, t9:+1.389, t10:+2.500
+  Bstar - Gstar (decoder of the mean waveform vs mean of decoder outputs, measured): mean +0.99 (95% CI +0.11 to +1.98), +6/0:0/-3, sign p=0.5078 (non-ties), Wilcoxon p=0.0977, LOPO +0.67 to +1.25
+     per person: t2:-1.056, t3:-0.056, t4:+0.111, t5:+0.778, t6:+1.056, t7:+1.167, t8:+3.611, t9:-0.056, t10:+3.389
+  Astar - A_clip_off (waveform headroom): mean +3.43 (95% CI +2.28 to +4.68), +9/0:0/-0, sign p=0.0039 (non-ties), Wilcoxon p=0.0039, LOPO +2.92 to +3.75
+     per person: t2:+3.222, t3:+4.500, t4:+4.389, t5:+0.833, t6:+2.778, t7:+1.667, t8:+7.444, t9:+1.889, t10:+4.111
 
 ====================================================================================================
 E5: does calibration recover information WITHIN categories? (k = 500)
@@ -245,71 +249,71 @@ E5: does calibration recover information WITHIN categories? (k = 500)
 s4R4: per-person means (rows = gallery x method x edit)
                        top1  within_win  between_win  between_margin  cat_acc
 gallery method edit                                                          
-G0      rot    cat    5.156      21.157       11.505          -0.071   36.667
-               none  11.989      29.236       36.111          -0.026   61.481
-               rand  11.681      28.906       35.547          -0.027   61.161
-               shuf   6.386      21.182       17.464          -0.059   47.308
-        zero   cat    3.833      18.333        9.676          -0.083   34.190
-               none   8.889      24.537       27.500          -0.051   56.181
-               rand   8.607      24.280       26.652          -0.050   55.521
-               shuf   4.734      18.613       13.762          -0.075   43.303
-G2      rot    cat    7.833      24.653       14.282          -0.066   37.546
-               none  15.744      34.699       37.523          -0.021   62.778
-               rand  15.495      34.082       37.124          -0.022   62.391
-               shuf   8.629      24.696       20.009          -0.053   49.302
-        zero   cat    5.600      21.875       11.806          -0.081   36.204
-               none  11.433      27.731       27.894          -0.046   56.944
-               rand  11.112      27.750       27.605          -0.046   56.493
-               shuf   6.384      21.211       15.155          -0.071   44.693
+G0      rot    cat    5.821      22.737       12.449          -0.068   36.343
+               none  12.951      30.581       36.883          -0.024   61.073
+               rand  12.623      30.291       36.400          -0.025   60.694
+               shuf   7.025      22.769       18.700          -0.057   47.402
+        zero   cat    4.370      19.779       10.442          -0.081   33.912
+               none   9.284      25.913       27.006          -0.050   53.601
+               rand   9.077      25.666       26.349          -0.049   53.102
+               shuf   5.187      19.827       14.248          -0.073   42.568
+G2      rot    cat    8.698      26.942       16.538          -0.062   38.940
+               none  17.802      36.973       40.792          -0.017   63.374
+               rand  17.409      36.451       40.301          -0.018   62.946
+               shuf   9.863      27.054       22.427          -0.049   49.949
+        zero   cat    6.370      23.663       13.349          -0.076   36.587
+               none  12.877      30.517       29.270          -0.044   55.466
+               rand  12.479      30.224       29.084          -0.043   55.208
+               shuf   7.431      23.331       16.872          -0.067   44.469
 
 bench: per-person means (rows = gallery x method x edit)
                        top1  within_win  between_win  between_margin  cat_acc
 gallery method edit                                                          
-G0      rot    cat   12.867      39.444       25.764          -0.044   42.222
-               none  25.633      45.069       56.458           0.024   73.472
-               rand  25.152      44.896       55.715           0.019   72.677
-               shuf  15.412      36.174       34.385          -0.026   57.465
-        zero   cat    9.700      32.500       19.097          -0.062   38.542
-               none  17.300      37.986       44.167          -0.008   68.542
-               rand  16.778      38.295       43.375          -0.010   68.215
-               shuf  10.922      31.844       25.899          -0.047   50.910
-G2      rot    cat   22.133      47.986       33.333          -0.031   44.861
-               none  36.900      55.417       64.861           0.037   78.264
-               rand  36.187      55.146       63.941           0.032   78.010
-               shuf  23.838      46.424       43.535          -0.010   62.816
-        zero   cat   14.933      41.042       25.417          -0.051   40.347
-               none  24.833      46.528       51.042           0.006   70.833
-               rand  24.175      46.222       50.715           0.003   71.191
-               shuf  16.257      38.472       32.840          -0.035   55.451
+G0      rot    cat   13.593      39.429       26.466          -0.042   43.441
+               none  26.519      46.489       58.912           0.027   73.843
+               rand  26.072      46.528       58.185           0.022   73.329
+               shuf  16.721      37.764       36.572          -0.023   58.897
+        zero   cat   10.481      33.642       20.139          -0.059   40.239
+               none  18.611      40.046       45.795          -0.006   67.477
+               rand  18.334      39.979       45.041          -0.008   66.952
+               shuf  12.181      32.994       27.982          -0.044   52.062
+G2      rot    cat   22.870      48.881       36.150          -0.026   48.611
+               none  37.611      56.829       67.554           0.042   78.897
+               rand  37.189      56.779       66.736           0.036   78.650
+               shuf  25.923      48.281       46.414          -0.006   64.742
+        zero   cat   15.759      41.628       28.665          -0.047   43.634
+               none  27.333      48.997       52.585           0.007   69.792
+               rand  26.624      48.929       51.883           0.004   69.851
+               shuf  18.480      40.712       35.642          -0.031   56.653
 
 E5 PRIMARY (Holm over two)
-  [PRIMARY] E5-H1 rot - zero, within-category win %, G2, no edit: mean +6.97 (95% CI +3.61 to +10.32), +5/0:0/-0, sign p=0.0625 (non-ties), Wilcoxon p=0.0625, LOPO +5.70 to +8.36
-     per person: t2:+1.389, t3:+10.648, t4:+4.514, t5:+6.250, t6:+12.037
-  [PRIMARY] E5-H2 rot - zero, between-category margin (x100), G2, no edit: mean +2.53 (95% CI +1.38 to +3.64), +5/0:0/-0, sign p=0.0625 (non-ties), Wilcoxon p=0.0625, LOPO +2.06 to +3.02
-     per person: t2:+0.572, t3:+4.403, t4:+2.337, t5:+2.496, t6:+2.829
-  HOLM: {'H1': np.float64(0.125), 'H2': np.float64(0.125)}
+  [PRIMARY] E5-H1 rot - zero, within-category win %, G2, no edit: mean +6.46 (95% CI +4.17 to +8.96), +9/0:0/-0, sign p=0.0039 (non-ties), Wilcoxon p=0.0039, LOPO +5.76 to +7.09
+     per person: t2:+1.389, t3:+10.648, t4:+4.514, t5:+6.250, t6:+12.037, t7:+4.861, t8:+11.458, t9:+2.662, t10:+4.282
+  [PRIMARY] E5-H2 rot - zero, between-category margin (x100), G2, no edit: mean +2.65 (95% CI +1.84 to +3.45), +9/0:0/-0, sign p=0.0039 (non-ties), Wilcoxon p=0.0039, LOPO +2.43 to +2.91
+     per person: t2:+0.572, t3:+4.403, t4:+2.337, t5:+2.496, t6:+2.829, t7:+4.192, t8:+3.915, t9:+1.234, t10:+1.903
+  HOLM: {'H1': np.float64(0.0078), 'H2': np.float64(0.0078)}
   secondary:
-  rot - zero, between-category win %, G2: mean +9.63 (95% CI +4.75 to +13.98), +5/0:0/-0, sign p=0.0625 (non-ties), Wilcoxon p=0.0625, LOPO +7.75 to +11.78
-     per person: t2:+1.042, t3:+17.130, t4:+11.458, t5:+10.301, t6:+8.218
-  rot - zero, category accuracy %, G2: mean +5.83 (95% CI +4.26 to +7.85), +5/0:0/-0, sign p=0.0625 (non-ties), Wilcoxon p=0.0625, LOPO +4.89 to +6.48
-     per person: t2:+3.241, t3:+9.606, t4:+5.787, t5:+4.630, t6:+5.903
-  zero: category-erasure excess over size-matched shuffled, within_win, G2: mean -0.66 (95% CI -1.48 to +0.05), +2/0:0/-3, sign p=1.0000 (non-ties), Wilcoxon p=0.3125, LOPO -0.90 to -0.27
-     per person: t2:-0.718, t3:-0.729, t4:+0.295, t5:+0.081, t6:-2.251
-  zero: category-erasure excess over size-matched shuffled, between_win, G2: mean +3.35 (95% CI +1.66 to +4.98), +5/0:0/-0, sign p=0.0625 (non-ties), Wilcoxon p=0.0625, LOPO +2.81 to +4.06
-     per person: t2:+4.948, t3:+1.800, t4:+0.515, t5:+3.970, t6:+5.515
-  zero: category-erasure excess over size-matched shuffled, top1, G2: mean +0.78 (95% CI +0.36 to +1.19), +5/0:0/-0, sign p=0.0625 (non-ties), Wilcoxon p=0.0625, LOPO +0.61 to +0.97
-     per person: t2:+0.564, t3:+0.058, t4:+1.469, t5:+0.994, t6:+0.833
-  rot: category-erasure excess over size-matched shuffled, within_win, G2: mean +0.04 (95% CI -1.31 to +1.34), +2/0:0/-3, sign p=1.0000 (non-ties), Wilcoxon p=1.0000, LOPO -0.51 to +0.62
-     per person: t2:+0.469, t3:-0.046, t4:-0.197, t5:+2.263, t6:-2.274
-  rot: category-erasure excess over size-matched shuffled, between_win, G2: mean +5.73 (95% CI +5.15 to +6.37), +5/0:0/-0, sign p=0.0625 (non-ties), Wilcoxon p=0.0625, LOPO +5.43 to +5.94
-     per person: t2:+6.904, t3:+5.735, t4:+4.878, t5:+5.799, t6:+5.318
-  rot: category-erasure excess over size-matched shuffled, top1, G2: mean +0.80 (95% CI +0.08 to +1.67), +4/0:0/-1, sign p=0.3750 (non-ties), Wilcoxon p=0.1875, LOPO +0.41 to +1.07
-     per person: t2:+0.439, t3:-0.306, t4:+2.328, t5:+1.233, t6:+0.286
-  erasure excess, rot - zero, within_win (does calibration change reliance?): mean +0.71 (95% CI -0.07 to +1.54), +3/0:0/-2, sign p=1.0000 (non-ties), Wilcoxon p=0.3125, LOPO +0.34 to +1.01
-     per person: t2:+1.186, t3:+0.683, t4:-0.492, t5:+2.182, t6:-0.023
-  erasure excess, rot - zero, between_win (does calibration change reliance?): mean +2.38 (95% CI +1.03 to +3.77), +4/0:0/-1, sign p=0.3750 (non-ties), Wilcoxon p=0.1250, LOPO +1.88 to +3.02
-     per person: t2:+1.956, t3:+3.935, t4:+4.363, t5:+1.829, t6:-0.197
-  rot - zero, within-category win %, G2, 80-rep benchmark: mean +8.89 (95% CI +2.92 to +15.42), +4/0:1/-0, sign p=0.1250 (non-ties), Wilcoxon p=0.1250, LOPO +5.73 to +11.11
-     per person: t2:+0.000, t3:+21.528, t4:+4.167, t5:+12.500, t6:+6.250
-  rot - zero, within-category win %, G0: mean +4.70 (95% CI +2.27 to +6.57), +5/0:0/-0, sign p=0.0625 (non-ties), Wilcoxon p=0.0625, LOPO +4.11 to +5.84
-     per person: t2:+0.116, t3:+7.060, t4:+3.935, t5:+6.366, t6:+6.019
+  rot - zero, between-category win %, G2: mean +11.52 (95% CI +7.73 to +15.30), +9/0:0/-0, sign p=0.0039 (non-ties), Wilcoxon p=0.0039, LOPO +10.23 to +12.83
+     per person: t2:+1.042, t3:+17.130, t4:+11.458, t5:+10.301, t6:+8.218, t7:+21.875, t8:+16.319, t9:+6.366, t10:+10.995
+  rot - zero, category accuracy %, G2: mean +7.91 (95% CI +5.66 to +10.43), +9/0:0/-0, sign p=0.0039 (non-ties), Wilcoxon p=0.0039, LOPO +7.00 to +8.49
+     per person: t2:+3.241, t3:+9.606, t4:+5.787, t5:+4.630, t6:+5.903, t7:+15.162, t8:+12.847, t9:+5.903, t10:+8.102
+  zero: category-erasure excess over size-matched shuffled, within_win, G2: mean -0.33 (95% CI -1.07 to +0.50), +3/0:0/-6, sign p=0.5078 (non-ties), Wilcoxon p=0.3008, LOPO -0.67 to -0.09
+     per person: t2:-0.718, t3:-0.729, t4:+0.295, t5:+0.081, t6:-2.251, t7:-0.584, t8:+2.390, t9:-0.191, t10:-1.273
+  zero: category-erasure excess over size-matched shuffled, between_win, G2: mean +3.52 (95% CI +2.33 to +4.75), +9/0:0/-0, sign p=0.0039 (non-ties), Wilcoxon p=0.0039, LOPO +3.14 to +3.90
+     per person: t2:+4.948, t3:+1.800, t4:+0.515, t5:+3.970, t6:+5.515, t7:+2.546, t8:+6.574, t9:+2.118, t10:+3.721
+  zero: category-erasure excess over size-matched shuffled, top1, G2: mean +1.06 (95% CI +0.71 to +1.39), +9/0:0/-0, sign p=0.0039 (non-ties), Wilcoxon p=0.0039, LOPO +0.95 to +1.19
+     per person: t2:+0.564, t3:+0.058, t4:+1.469, t5:+0.994, t6:+0.833, t7:+1.914, t8:+1.328, t9:+1.525, t10:+0.856
+  rot: category-erasure excess over size-matched shuffled, within_win, G2: mean +0.11 (95% CI -0.68 to +0.90), +4/0:0/-5, sign p=1.0000 (non-ties), Wilcoxon p=0.9102, LOPO -0.16 to +0.41
+     per person: t2:+0.469, t3:-0.046, t4:-0.197, t5:+2.263, t6:-2.274, t7:-0.087, t8:+1.325, t9:+0.312, t10:-0.752
+  rot: category-erasure excess over size-matched shuffled, between_win, G2: mean +5.89 (95% CI +4.77 to +6.84), +9/0:0/-0, sign p=0.0039 (non-ties), Wilcoxon p=0.0039, LOPO +5.60 to +6.34
+     per person: t2:+6.904, t3:+5.735, t4:+4.878, t5:+5.799, t6:+5.318, t7:+8.166, t8:+6.858, t9:+2.274, t10:+7.066
+  rot: category-erasure excess over size-matched shuffled, top1, G2: mean +1.17 (95% CI +0.58 to +1.75), +8/0:0/-1, sign p=0.0391 (non-ties), Wilcoxon p=0.0117, LOPO +1.00 to +1.35
+     per person: t2:+0.439, t3:-0.306, t4:+2.328, t5:+1.233, t6:+0.286, t7:+1.169, t8:+2.506, t9:+0.942, t10:+1.889
+  erasure excess, rot - zero, within_win (does calibration change reliance?): mean +0.44 (95% CI -0.13 to +1.04), +6/0:0/-3, sign p=0.5078 (non-ties), Wilcoxon p=0.1641, LOPO +0.23 to +0.63
+     per person: t2:+1.186, t3:+0.683, t4:-0.492, t5:+2.182, t6:-0.023, t7:+0.498, t8:-1.065, t9:+0.503, t10:+0.521
+  erasure excess, rot - zero, between_win (does calibration change reliance?): mean +2.37 (95% CI +1.11 to +3.62), +8/0:0/-1, sign p=0.0391 (non-ties), Wilcoxon p=0.0117, LOPO +1.96 to +2.69
+     per person: t2:+1.956, t3:+3.935, t4:+4.363, t5:+1.829, t6:-0.197, t7:+5.619, t8:+0.284, t9:+0.156, t10:+3.345
+  rot - zero, within-category win %, G2, 80-rep benchmark: mean +7.83 (95% CI +3.70 to +12.58), +8/0:1/-0, sign p=0.0078 (non-ties), Wilcoxon p=0.0078, LOPO +6.12 to +8.81
+     per person: t2:+0.000, t3:+21.528, t4:+4.167, t5:+12.500, t6:+6.250, t7:+1.389, t8:+16.319, t9:+2.431, t10:+5.903
+  rot - zero, within-category win %, G0: mean +4.67 (95% CI +2.93 to +6.13), +9/0:0/-0, sign p=0.0039 (non-ties), Wilcoxon p=0.0039, LOPO +4.35 to +5.24
+     per person: t2:+0.116, t3:+7.060, t4:+3.935, t5:+6.366, t6:+6.019, t7:+7.176, t8:+4.514, t9:+0.810, t10:+6.019
